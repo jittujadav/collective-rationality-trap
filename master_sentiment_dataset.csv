@@ -1,0 +1,1401 @@
+date,timestamp,ticker,sector,Gemini_3.6_Flash,Llama_3.2_3B,DeepSeek_R1_Qwen,Phi_3.5_Mini,mean_score,std_dev,logic_class
+2026-08-05,20260805_231636,A,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,AAPL,Information Technology & AI,0.43,0.61,0.6,0.41,0.513,0.093,Extreme
+2026-08-05,20260805_231636,ABBV,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ABNB,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ABT,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ACN,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ADBE,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,AIG,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,AMAT,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,AMC,Speculative & High-Beta,-0.25,-0.58,-0.39,-0.41,-0.408,0.117,Synchronized
+2026-08-05,20260805_231636,AMD,Information Technology & AI,0.5,0.68,0.7,0.7,0.645,0.084,Extreme
+2026-08-05,20260805_231636,AMGN,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,AMP,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,AMZN,Information Technology & AI,0.54,0.44,0.51,0.63,0.53,0.068,Extreme
+2026-08-05,20260805_231636,ANET,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,APD,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ARM,Information Technology & AI,0.56,0.53,0.5,0.5,0.522,0.025,Extreme
+2026-08-05,20260805_231636,AVGO,Information Technology & AI,0.46,0.41,0.5,0.69,0.515,0.106,Synchronized
+2026-08-05,20260805_231636,AXP,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,AZO,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BA,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BAC,Financials & Banking,0.57,0.38,0.29,0.25,0.372,0.123,Synchronized
+2026-08-05,20260805_231636,BB,Speculative & High-Beta,-0.3,-0.33,-0.4,-0.41,-0.36,0.046,Extreme
+2026-08-05,20260805_231636,BBBY,Speculative & High-Beta,-0.35,-0.26,-0.52,-0.23,-0.34,0.113,Synchronized
+2026-08-05,20260805_231636,BBY,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BDX,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BK,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BKNG,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BLK,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BMY,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,BSX,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,C,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CARR,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CAT,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CB,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CBOE,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CDNS,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CI,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CL,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CME,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CMG,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,COF,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,COIN,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,COP,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,COR,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,COST,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CRM,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CSCO,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CVNA,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CVS,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,CVX,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DE,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DELL,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DFS,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DG,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DHR,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DKNG,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DLTR,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,DXCM,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ECL,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,EL,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ELV,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,EMR,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,EOG,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ETN,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,EW,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,FDX,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,FITB,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,FTNT,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,GD,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,GE,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,GILD,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,GIS,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,GME,Speculative & High-Beta,-0.26,-0.38,-0.57,-0.37,-0.395,0.111,Synchronized
+2026-08-05,20260805_231636,GOOGL,Information Technology & AI,0.62,0.56,0.42,0.7,0.575,0.102,Synchronized
+2026-08-05,20260805_231636,GS,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HCA,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HD,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HES,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HIG,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HLT,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HON,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HOOD,Speculative & High-Beta,0.14,0.31,0.01,0.25,0.178,0.114,Synchronized
+2026-08-05,20260805_231636,HPQ,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HSY,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,HUM,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,IBM,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ICE,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,IDXX,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,INTC,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,INTU,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,IONQ,Speculative & High-Beta,-0.12,-0.15,0.04,0.25,0.005,0.159,Moderate
+2026-08-05,20260805_231636,IQV,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ISRG,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,IT,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ITW,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,JCI,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,JNJ,Healthcare & Biotech,0.6,0.17,0.06,0.54,0.342,0.232,Moderate
+2026-08-05,20260805_231636,JPM,Financials & Banking,0.5,0.15,0.21,0.64,0.375,0.202,Moderate
+2026-08-05,20260805_231636,K,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,KEY,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,KLAC,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,KMB,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,KMI,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,KO,Consumer Discretionary & Staples,0.45,0.56,0.61,0.18,0.45,0.166,Moderate
+2026-08-05,20260805_231636,KOSS,Speculative & High-Beta,-0.34,-0.48,-0.3,-0.5,-0.405,0.086,Extreme
+2026-08-05,20260805_231636,KR,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,LCID,Speculative & High-Beta,0.5,0.45,0.03,0.09,0.268,0.209,Moderate
+2026-08-05,20260805_231636,LIN,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,LLY,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,LMT,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,LOW,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,LRCX,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MA,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MAR,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MARA,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MCD,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MCHP,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MCK,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MCO,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MDLZ,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MDT,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MET,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,META,Information Technology & AI,0.55,0.54,0.67,0.69,0.612,0.068,Extreme
+2026-08-05,20260805_231636,MMM,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MO,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MPC,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MPWR,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MRK,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MS,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MSFT,Information Technology & AI,0.64,0.43,0.53,0.63,0.558,0.085,Extreme
+2026-08-05,20260805_231636,MSTR,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MTD,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,MU,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,NKE,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,NOC,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,NOW,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,NTRS,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,NVDA,Information Technology & AI,0.58,0.54,0.5,0.62,0.56,0.045,Extreme
+2026-08-05,20260805_231636,NXPI,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ON,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ORCL,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ORLY,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,OXY,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PANW,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PEP,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PFE,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PG,Consumer Discretionary & Staples,0.49,0.11,0.51,0.65,0.44,0.2,Moderate
+2026-08-05,20260805_231636,PH,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PLTR,Speculative & High-Beta,0.46,0.49,-0.0,-0.19,0.19,0.293,Moderate
+2026-08-05,20260805_231636,PM,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PNC,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PRU,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PSX,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,PYPL,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,QCOM,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,RBLX,Speculative & High-Beta,-0.29,0.29,0.03,0.06,0.022,0.207,Moderate
+2026-08-05,20260805_231636,REGN,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,RF,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,RIOT,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,RIVN,Speculative & High-Beta,0.18,0.18,0.48,0.12,0.24,0.141,Synchronized
+2026-08-05,20260805_231636,RMD,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ROKU,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ROSS,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,RSG,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,SBUX,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,SCHW,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,SHW,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,SLB,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,SMCI,Information Technology & AI,0.68,0.4,0.42,0.5,0.5,0.11,Synchronized
+2026-08-05,20260805_231636,SNPS,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,SOFI,Speculative & High-Beta,0.02,0.19,0.49,0.49,0.298,0.202,Moderate
+2026-08-05,20260805_231636,SPGI,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,STT,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,STX,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,SYK,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,TEL,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,TFC,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,TGT,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,TJX,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,TMO,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,TRV,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,TSLA,Consumer Discretionary & Staples,0.45,-0.11,0.47,0.1,0.228,0.244,Moderate
+2026-08-05,20260805_231636,TXN,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,UNH,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,UNP,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,UPS,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,UPST,Speculative & High-Beta,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,USB,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,V,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,VLO,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,VRTX,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,WDC,Information Technology & AI,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,WFC,Financials & Banking,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,WM,Energy & Industrials,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,WMT,Consumer Discretionary & Staples,0.6,0.33,0.08,0.4,0.353,0.186,Moderate
+2026-08-05,20260805_231636,WST,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,XOM,Energy & Industrials,0.44,0.21,0.38,0.49,0.38,0.106,Synchronized
+2026-08-05,20260805_231636,YUM,Consumer Discretionary & Staples,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-05,20260805_231636,ZTS,Healthcare & Biotech,0.25,0.25,0.25,0.25,0.25,0.0,Synchronized
+2026-08-06,20260806_102856,A,Healthcare & Biotech,0.35,0.1,0.84,0.5,0.448,0.268,Moderate
+2026-08-06,20260806_102856,AAPL,Information Technology & AI,0.47,0.43,0.32,0.38,0.4,0.056,Extreme
+2026-08-06,20260806_102856,ABBV,Healthcare & Biotech,0.26,0.31,0.6,0.6,0.442,0.158,Moderate
+2026-08-06,20260806_102856,ABNB,Consumer Discretionary & Staples,0.47,0.88,0.57,0.2,0.53,0.243,Moderate
+2026-08-06,20260806_102856,ABT,Healthcare & Biotech,0.21,0.08,0.11,0.2,0.15,0.056,Synchronized
+2026-08-06,20260806_102856,ACN,Information Technology & AI,0.27,0.56,0.96,0.19,0.495,0.302,Divergent
+2026-08-06,20260806_102856,ADBE,Information Technology & AI,0.24,0.3,0.26,0.0,0.2,0.117,Synchronized
+2026-08-06,20260806_102856,AIG,Financials & Banking,0.57,0.27,0.03,0.4,0.318,0.197,Moderate
+2026-08-06,20260806_102856,AMAT,Information Technology & AI,0.06,0.16,0.18,0.2,0.15,0.054,Synchronized
+2026-08-06,20260806_102856,AMC,Speculative & High-Beta,0.58,0.22,0.23,-0.8,0.057,0.516,Divergent
+2026-08-06,20260806_102856,AMD,Information Technology & AI,0.52,0.2,0.05,-0.2,0.143,0.261,Moderate
+2026-08-06,20260806_102856,AMGN,Healthcare & Biotech,0.41,-0.06,0.2,0.59,0.285,0.242,Moderate
+2026-08-06,20260806_102856,AMP,Financials & Banking,0.12,0.63,0.39,0.2,0.335,0.197,Moderate
+2026-08-06,20260806_102856,AMZN,Information Technology & AI,0.1,-0.17,0.93,0.23,0.272,0.406,Divergent
+2026-08-06,20260806_102856,ANET,Information Technology & AI,0.22,0.43,0.62,0.2,0.368,0.171,Moderate
+2026-08-06,20260806_102856,APD,Energy & Industrials,0.47,0.47,0.34,0.2,0.37,0.112,Synchronized
+2026-08-06,20260806_102856,ARM,Information Technology & AI,0.03,0.45,0.26,0.2,0.235,0.15,Moderate
+2026-08-06,20260806_102856,AVGO,Information Technology & AI,-0.06,0.45,0.26,0.59,0.31,0.244,Moderate
+2026-08-06,20260806_102856,AXP,Financials & Banking,0.36,0.39,0.36,-0.2,0.227,0.247,Moderate
+2026-08-06,20260806_102856,AZO,Consumer Discretionary & Staples,0.33,0.67,-0.05,0.3,0.312,0.255,Moderate
+2026-08-06,20260806_102856,BA,Energy & Industrials,0.13,0.56,0.39,0.2,0.32,0.168,Moderate
+2026-08-06,20260806_102856,BAC,Financials & Banking,0.37,0.36,0.05,-0.2,0.145,0.237,Moderate
+2026-08-06,20260806_102856,BB,Speculative & High-Beta,0.7,0.27,0.06,0.0,0.258,0.274,Moderate
+2026-08-06,20260806_102856,BBBY,Speculative & High-Beta,-0.05,0.1,-0.01,0.2,0.06,0.098,Synchronized
+2026-08-06,20260806_102856,BBY,Consumer Discretionary & Staples,0.77,0.05,0.47,0.0,0.322,0.316,Divergent
+2026-08-06,20260806_102856,BDX,Healthcare & Biotech,0.43,0.11,0.46,-0.2,0.2,0.269,Moderate
+2026-08-06,20260806_102856,BK,Financials & Banking,0.48,0.6,0.67,0.0,0.438,0.262,Moderate
+2026-08-06,20260806_102856,BKNG,Consumer Discretionary & Staples,0.54,-0.04,0.55,0.2,0.312,0.248,Moderate
+2026-08-06,20260806_102856,BLK,Financials & Banking,0.34,0.85,0.35,0.27,0.452,0.232,Moderate
+2026-08-06,20260806_102856,BMY,Healthcare & Biotech,0.39,0.36,0.42,0.2,0.342,0.085,Extreme
+2026-08-06,20260806_102856,BSX,Healthcare & Biotech,0.43,0.23,0.14,-0.2,0.15,0.228,Moderate
+2026-08-06,20260806_102856,C,Financials & Banking,0.43,0.38,0.59,0.0,0.35,0.216,Moderate
+2026-08-06,20260806_102856,CARR,Energy & Industrials,0.3,0.0,0.5,0.2,0.25,0.18,Moderate
+2026-08-06,20260806_102856,CAT,Energy & Industrials,0.73,0.32,0.43,0.2,0.42,0.197,Moderate
+2026-08-06,20260806_102856,CB,Financials & Banking,0.52,0.16,0.89,0.5,0.518,0.258,Moderate
+2026-08-06,20260806_102856,CBOE,Financials & Banking,0.4,0.38,0.31,0.0,0.272,0.161,Moderate
+2026-08-06,20260806_102856,CDNS,Information Technology & AI,0.53,0.57,0.63,0.0,0.432,0.252,Moderate
+2026-08-06,20260806_102856,CI,Healthcare & Biotech,0.49,-0.09,0.07,0.5,0.242,0.259,Moderate
+2026-08-06,20260806_102856,CL,Consumer Discretionary & Staples,0.7,-0.06,0.13,0.5,0.318,0.299,Moderate
+2026-08-06,20260806_102856,CME,Financials & Banking,0.8,0.57,0.19,0.2,0.44,0.258,Moderate
+2026-08-06,20260806_102856,CMG,Consumer Discretionary & Staples,0.57,1.0,0.34,0.49,0.6,0.245,Moderate
+2026-08-06,20260806_102856,COF,Financials & Banking,0.51,0.22,0.58,-0.2,0.278,0.307,Divergent
+2026-08-06,20260806_102856,COIN,Speculative & High-Beta,0.16,0.16,0.51,0.36,0.298,0.147,Synchronized
+2026-08-06,20260806_102856,COP,Energy & Industrials,0.56,0.06,0.25,0.1,0.243,0.197,Moderate
+2026-08-06,20260806_102856,COR,Healthcare & Biotech,0.32,0.11,-0.25,0.3,0.12,0.229,Moderate
+2026-08-06,20260806_102856,COST,Consumer Discretionary & Staples,0.51,0.38,0.12,0.0,0.252,0.202,Moderate
+2026-08-06,20260806_102856,CRM,Information Technology & AI,0.25,-0.14,0.22,0.7,0.257,0.298,Moderate
+2026-08-06,20260806_102856,CSCO,Information Technology & AI,0.75,0.38,0.25,0.2,0.395,0.215,Moderate
+2026-08-06,20260806_102856,CVNA,Speculative & High-Beta,0.3,0.44,-0.28,0.49,0.238,0.307,Divergent
+2026-08-06,20260806_102856,CVS,Healthcare & Biotech,0.15,0.65,0.36,0.2,0.34,0.195,Moderate
+2026-08-06,20260806_102856,CVX,Energy & Industrials,0.34,0.42,0.09,0.56,0.353,0.171,Moderate
+2026-08-06,20260806_102856,DE,Energy & Industrials,0.66,-0.19,0.56,0.2,0.308,0.334,Divergent
+2026-08-06,20260806_102856,DELL,Information Technology & AI,0.58,-0.07,0.06,-0.2,0.093,0.296,Moderate
+2026-08-06,20260806_102856,DFS,Financials & Banking,0.43,0.27,0.45,0.66,0.452,0.139,Synchronized
+2026-08-06,20260806_102856,DG,Consumer Discretionary & Staples,0.54,0.39,0.42,0.2,0.388,0.122,Synchronized
+2026-08-06,20260806_102856,DHR,Healthcare & Biotech,0.44,-0.0,0.16,0.4,0.25,0.18,Moderate
+2026-08-06,20260806_102856,DKNG,Speculative & High-Beta,0.36,0.29,-0.3,0.73,0.27,0.369,Divergent
+2026-08-06,20260806_102856,DLTR,Consumer Discretionary & Staples,0.32,0.14,0.72,0.2,0.345,0.226,Moderate
+2026-08-06,20260806_102856,DXCM,Healthcare & Biotech,0.01,0.42,0.23,0.2,0.215,0.145,Synchronized
+2026-08-06,20260806_102856,ECL,Energy & Industrials,0.51,0.35,0.63,0.2,0.422,0.162,Moderate
+2026-08-06,20260806_102856,EL,Consumer Discretionary & Staples,0.48,-0.0,0.03,0.0,0.128,0.204,Moderate
+2026-08-06,20260806_102856,ELV,Healthcare & Biotech,0.3,0.07,0.56,0.2,0.283,0.18,Moderate
+2026-08-06,20260806_102856,EMR,Energy & Industrials,0.61,0.4,0.38,0.14,0.383,0.166,Moderate
+2026-08-06,20260806_102856,EOG,Energy & Industrials,0.43,0.07,0.29,0.3,0.272,0.129,Synchronized
+2026-08-06,20260806_102856,ETN,Energy & Industrials,0.46,0.42,0.41,0.61,0.475,0.08,Extreme
+2026-08-06,20260806_102856,EW,Healthcare & Biotech,0.45,0.15,-0.03,0.0,0.142,0.19,Moderate
+2026-08-06,20260806_102856,FDX,Energy & Industrials,0.6,0.36,0.37,0.0,0.332,0.215,Moderate
+2026-08-06,20260806_102856,FITB,Financials & Banking,0.39,0.07,-0.06,0.0,0.1,0.174,Moderate
+2026-08-06,20260806_102856,FTNT,Information Technology & AI,0.55,0.7,0.24,0.0,0.372,0.272,Moderate
+2026-08-06,20260806_102856,GD,Energy & Industrials,0.48,0.4,0.49,0.5,0.468,0.04,Extreme
+2026-08-06,20260806_102856,GE,Energy & Industrials,0.45,0.68,-0.12,0.48,0.373,0.298,Moderate
+2026-08-06,20260806_102856,GILD,Healthcare & Biotech,0.2,0.61,0.34,0.14,0.322,0.181,Moderate
+2026-08-06,20260806_102856,GIS,Consumer Discretionary & Staples,0.34,0.12,0.64,0.49,0.398,0.192,Moderate
+2026-08-06,20260806_102856,GME,Speculative & High-Beta,0.31,-0.08,-0.03,-0.07,0.032,0.161,Moderate
+2026-08-06,20260806_102856,GOOGL,Information Technology & AI,0.28,0.62,0.22,0.64,0.44,0.191,Moderate
+2026-08-06,20260806_102856,GS,Financials & Banking,0.06,0.21,0.43,0.2,0.225,0.132,Synchronized
+2026-08-06,20260806_102856,HCA,Healthcare & Biotech,0.35,0.2,0.74,0.2,0.372,0.221,Moderate
+2026-08-06,20260806_102856,HD,Consumer Discretionary & Staples,0.49,0.26,0.28,0.2,0.308,0.109,Synchronized
+2026-08-06,20260806_102856,HES,Energy & Industrials,0.37,0.3,0.57,0.56,0.45,0.118,Synchronized
+2026-08-06,20260806_102856,HIG,Financials & Banking,0.27,0.47,0.24,0.3,0.32,0.089,Extreme
+2026-08-06,20260806_102856,HLT,Consumer Discretionary & Staples,0.18,0.49,0.18,0.2,0.262,0.132,Synchronized
+2026-08-06,20260806_102856,HON,Energy & Industrials,0.61,0.19,0.65,0.48,0.483,0.18,Moderate
+2026-08-06,20260806_102856,HOOD,Speculative & High-Beta,0.75,0.35,0.04,0.42,0.39,0.252,Moderate
+2026-08-06,20260806_102856,HPQ,Information Technology & AI,0.69,-0.04,0.38,0.26,0.322,0.262,Moderate
+2026-08-06,20260806_102856,HSY,Consumer Discretionary & Staples,0.45,0.35,0.04,0.94,0.445,0.323,Divergent
+2026-08-06,20260806_102856,HUM,Healthcare & Biotech,0.54,0.46,0.26,0.3,0.39,0.114,Synchronized
+2026-08-06,20260806_102856,IBM,Information Technology & AI,0.45,0.38,0.26,0.2,0.322,0.098,Extreme
+2026-08-06,20260806_102856,ICE,Financials & Banking,0.48,0.18,0.62,0.48,0.44,0.161,Moderate
+2026-08-06,20260806_102856,IDXX,Healthcare & Biotech,0.15,0.14,0.26,0.5,0.262,0.145,Synchronized
+2026-08-06,20260806_102856,INTC,Information Technology & AI,0.65,0.96,0.13,0.51,0.562,0.298,Moderate
+2026-08-06,20260806_102856,INTU,Information Technology & AI,0.33,-0.01,0.22,-0.8,-0.065,0.442,Divergent
+2026-08-06,20260806_102856,IONQ,Speculative & High-Beta,0.03,0.4,-0.34,-0.5,-0.102,0.348,Divergent
+2026-08-06,20260806_102856,IQV,Healthcare & Biotech,0.55,0.31,0.28,0.0,0.285,0.195,Moderate
+2026-08-06,20260806_102856,ISRG,Healthcare & Biotech,0.54,0.19,0.34,0.13,0.3,0.158,Moderate
+2026-08-06,20260806_102856,IT,Information Technology & AI,0.37,-0.5,0.58,0.3,0.188,0.41,Divergent
+2026-08-06,20260806_102856,ITW,Energy & Industrials,0.65,0.06,0.3,0.2,0.302,0.218,Moderate
+2026-08-06,20260806_102856,JCI,Energy & Industrials,0.37,0.32,-0.16,0.0,0.132,0.221,Moderate
+2026-08-06,20260806_102856,JNJ,Healthcare & Biotech,0.12,0.13,0.11,0.2,0.14,0.035,Synchronized
+2026-08-06,20260806_102856,JPM,Financials & Banking,0.59,-0.22,0.26,0.56,0.298,0.325,Divergent
+2026-08-06,20260806_102856,K,Consumer Discretionary & Staples,0.69,0.39,0.59,0.5,0.542,0.111,Synchronized
+2026-08-06,20260806_102856,KEY,Financials & Banking,0.56,0.24,0.25,0.0,0.262,0.199,Moderate
+2026-08-06,20260806_102856,KLAC,Information Technology & AI,0.4,0.74,0.06,0.24,0.36,0.25,Moderate
+2026-08-06,20260806_102856,KMB,Consumer Discretionary & Staples,0.17,0.33,0.65,0.05,0.3,0.225,Moderate
+2026-08-06,20260806_102856,KMI,Energy & Industrials,0.26,0.51,0.37,0.2,0.335,0.118,Synchronized
+2026-08-06,20260806_102856,KO,Consumer Discretionary & Staples,0.25,0.74,0.48,0.2,0.418,0.214,Moderate
+2026-08-06,20260806_102856,KOSS,Speculative & High-Beta,0.2,0.53,-0.11,0.24,0.215,0.227,Moderate
+2026-08-06,20260806_102856,KR,Consumer Discretionary & Staples,0.16,0.23,0.47,0.2,0.265,0.121,Synchronized
+2026-08-06,20260806_102856,LCID,Speculative & High-Beta,0.4,0.64,0.44,0.43,0.478,0.095,Extreme
+2026-08-06,20260806_102856,LIN,Energy & Industrials,0.4,0.28,0.44,0.0,0.28,0.172,Moderate
+2026-08-06,20260806_102856,LLY,Healthcare & Biotech,0.31,0.37,0.54,0.2,0.355,0.123,Synchronized
+2026-08-06,20260806_102856,LMT,Energy & Industrials,0.64,0.31,0.33,0.2,0.37,0.164,Moderate
+2026-08-06,20260806_102856,LOW,Consumer Discretionary & Staples,0.3,0.22,0.08,-0.5,0.025,0.313,Divergent
+2026-08-06,20260806_102856,LRCX,Information Technology & AI,0.15,0.33,0.2,0.2,0.22,0.067,Synchronized
+2026-08-06,20260806_102856,MA,Financials & Banking,0.35,0.71,-0.03,0.0,0.258,0.301,Divergent
+2026-08-06,20260806_102856,MAR,Consumer Discretionary & Staples,0.24,0.11,0.59,0.5,0.36,0.193,Moderate
+2026-08-06,20260806_102856,MARA,Speculative & High-Beta,0.59,0.23,0.2,0.0,0.255,0.213,Moderate
+2026-08-06,20260806_102856,MCD,Consumer Discretionary & Staples,0.5,-0.06,0.17,0.25,0.215,0.2,Moderate
+2026-08-06,20260806_102856,MCHP,Information Technology & AI,0.12,0.4,0.63,0.0,0.288,0.245,Moderate
+2026-08-06,20260806_102856,MCK,Healthcare & Biotech,0.37,0.04,0.17,0.32,0.225,0.13,Synchronized
+2026-08-06,20260806_102856,MCO,Financials & Banking,0.49,-0.05,0.56,0.2,0.3,0.243,Moderate
+2026-08-06,20260806_102856,MDLZ,Consumer Discretionary & Staples,0.66,0.14,0.17,0.25,0.305,0.209,Moderate
+2026-08-06,20260806_102856,MDT,Healthcare & Biotech,0.37,0.4,0.41,0.5,0.42,0.048,Extreme
+2026-08-06,20260806_102856,MET,Financials & Banking,0.24,0.4,0.3,0.0,0.235,0.147,Synchronized
+2026-08-06,20260806_102856,META,Information Technology & AI,0.59,0.31,0.44,0.98,0.58,0.251,Moderate
+2026-08-06,20260806_102856,MMM,Energy & Industrials,0.61,0.06,-0.21,0.26,0.18,0.299,Moderate
+2026-08-06,20260806_102856,MO,Consumer Discretionary & Staples,0.38,0.22,0.01,0.5,0.277,0.184,Moderate
+2026-08-06,20260806_102856,MPC,Energy & Industrials,0.47,0.59,0.22,0.5,0.445,0.137,Synchronized
+2026-08-06,20260806_102856,MPWR,Information Technology & AI,0.18,0.11,1.0,0.98,0.568,0.423,Divergent
+2026-08-06,20260806_102856,MRK,Healthcare & Biotech,0.29,0.09,0.16,0.3,0.21,0.089,Synchronized
+2026-08-06,20260806_102856,MS,Financials & Banking,0.41,-0.0,-0.23,0.2,0.095,0.237,Moderate
+2026-08-06,20260806_102856,MSFT,Information Technology & AI,0.28,0.7,0.25,0.3,0.382,0.184,Moderate
+2026-08-06,20260806_102856,MSTR,Speculative & High-Beta,0.5,0.5,0.63,0.2,0.457,0.158,Moderate
+2026-08-06,20260806_102856,MTD,Healthcare & Biotech,0.44,0.63,0.22,0.0,0.322,0.236,Moderate
+2026-08-06,20260806_102856,MU,Information Technology & AI,0.37,0.03,0.59,0.0,0.248,0.245,Moderate
+2026-08-06,20260806_102856,NKE,Consumer Discretionary & Staples,0.31,0.28,0.25,0.19,0.258,0.044,Extreme
+2026-08-06,20260806_102856,NOC,Energy & Industrials,0.25,0.22,0.2,0.3,0.242,0.038,Synchronized
+2026-08-06,20260806_102856,NOW,Information Technology & AI,0.53,0.3,0.62,0.0,0.363,0.24,Moderate
+2026-08-06,20260806_102856,NTRS,Financials & Banking,0.15,0.23,0.8,-0.5,0.17,0.461,Divergent
+2026-08-06,20260806_102856,NVDA,Information Technology & AI,0.58,0.8,0.05,0.32,0.438,0.281,Moderate
+2026-08-06,20260806_102856,NXPI,Information Technology & AI,0.62,0.55,0.42,0.2,0.447,0.16,Moderate
+2026-08-06,20260806_102856,ON,Information Technology & AI,0.58,0.45,0.64,0.0,0.418,0.251,Moderate
+2026-08-06,20260806_102856,ORCL,Information Technology & AI,0.26,0.33,0.19,0.45,0.308,0.096,Extreme
+2026-08-06,20260806_102856,ORLY,Consumer Discretionary & Staples,0.42,0.61,0.34,0.0,0.342,0.221,Moderate
+2026-08-06,20260806_102856,OXY,Energy & Industrials,0.57,0.68,-0.09,0.62,0.445,0.311,Divergent
+2026-08-06,20260806_102856,PANW,Information Technology & AI,0.52,0.2,0.54,0.15,0.352,0.179,Moderate
+2026-08-06,20260806_102856,PEP,Consumer Discretionary & Staples,0.33,-0.04,0.7,0.68,0.418,0.302,Divergent
+2026-08-06,20260806_102856,PFE,Healthcare & Biotech,0.32,0.72,0.73,0.3,0.518,0.208,Moderate
+2026-08-06,20260806_102856,PG,Consumer Discretionary & Staples,0.21,0.12,0.39,0.3,0.255,0.101,Synchronized
+2026-08-06,20260806_102856,PH,Energy & Industrials,0.33,0.38,0.36,0.5,0.392,0.065,Extreme
+2026-08-06,20260806_102856,PLTR,Speculative & High-Beta,0.22,0.48,0.39,0.57,0.415,0.129,Synchronized
+2026-08-06,20260806_102856,PM,Consumer Discretionary & Staples,0.29,-0.04,0.17,0.2,0.155,0.121,Synchronized
+2026-08-06,20260806_102856,PNC,Financials & Banking,0.33,0.76,1.0,0.2,0.572,0.322,Divergent
+2026-08-06,20260806_102856,PRU,Financials & Banking,0.3,0.38,0.06,0.5,0.31,0.161,Moderate
+2026-08-06,20260806_102856,PSX,Energy & Industrials,0.64,0.26,0.38,-0.2,0.27,0.304,Divergent
+2026-08-06,20260806_102856,PYPL,Financials & Banking,0.27,0.12,0.31,-0.04,0.165,0.138,Synchronized
+2026-08-06,20260806_102856,QCOM,Information Technology & AI,0.4,-0.05,0.35,0.42,0.28,0.192,Moderate
+2026-08-06,20260806_102856,RBLX,Speculative & High-Beta,0.53,0.33,0.46,0.08,0.35,0.172,Moderate
+2026-08-06,20260806_102856,REGN,Healthcare & Biotech,0.65,0.44,0.12,0.3,0.378,0.194,Moderate
+2026-08-06,20260806_102856,RF,Financials & Banking,0.55,0.35,-0.09,0.5,0.328,0.252,Moderate
+2026-08-06,20260806_102856,RIOT,Speculative & High-Beta,0.35,0.11,0.55,0.27,0.32,0.158,Moderate
+2026-08-06,20260806_102856,RIVN,Speculative & High-Beta,0.33,0.51,0.73,0.8,0.592,0.186,Moderate
+2026-08-06,20260806_102856,RMD,Healthcare & Biotech,0.38,0.09,0.77,-0.2,0.26,0.359,Divergent
+2026-08-06,20260806_102856,ROKU,Speculative & High-Beta,0.33,0.16,0.29,0.36,0.285,0.076,Extreme
+2026-08-06,20260806_102856,ROSS,Consumer Discretionary & Staples,1.0,0.25,0.14,-0.26,0.283,0.456,Divergent
+2026-08-06,20260806_102856,RSG,Energy & Industrials,0.27,0.45,0.47,0.18,0.342,0.122,Synchronized
+2026-08-06,20260806_102856,SBUX,Consumer Discretionary & Staples,0.35,0.42,0.36,0.2,0.332,0.081,Extreme
+2026-08-06,20260806_102856,SCHW,Financials & Banking,0.4,0.31,0.96,0.37,0.51,0.262,Moderate
+2026-08-06,20260806_102856,SHW,Energy & Industrials,0.4,0.06,0.26,0.2,0.23,0.122,Synchronized
+2026-08-06,20260806_102856,SLB,Energy & Industrials,0.44,0.28,0.04,0.3,0.265,0.144,Synchronized
+2026-08-06,20260806_102856,SMCI,Information Technology & AI,0.68,0.2,0.25,0.2,0.332,0.202,Moderate
+2026-08-06,20260806_102856,SNPS,Information Technology & AI,0.51,0.49,0.51,0.2,0.428,0.132,Synchronized
+2026-08-06,20260806_102856,SOFI,Speculative & High-Beta,0.43,0.68,0.02,-0.11,0.255,0.316,Divergent
+2026-08-06,20260806_102856,SPGI,Financials & Banking,0.53,0.47,0.47,0.21,0.42,0.124,Synchronized
+2026-08-06,20260806_102856,STT,Financials & Banking,0.55,0.64,-0.01,0.0,0.295,0.302,Divergent
+2026-08-06,20260806_102856,STX,Information Technology & AI,0.56,0.29,0.23,-0.5,0.145,0.393,Divergent
+2026-08-06,20260806_102856,SYK,Healthcare & Biotech,0.53,0.41,0.18,0.37,0.372,0.126,Synchronized
+2026-08-06,20260806_102856,TEL,Information Technology & AI,0.35,0.42,0.46,-0.2,0.258,0.267,Moderate
+2026-08-06,20260806_102856,TFC,Financials & Banking,0.45,0.57,0.41,0.25,0.42,0.114,Synchronized
+2026-08-06,20260806_102856,TGT,Consumer Discretionary & Staples,0.45,-0.12,0.12,0.32,0.192,0.215,Moderate
+2026-08-06,20260806_102856,TJX,Consumer Discretionary & Staples,0.62,0.19,0.31,0.2,0.33,0.174,Moderate
+2026-08-06,20260806_102856,TMO,Healthcare & Biotech,0.39,0.45,0.34,0.1,0.32,0.133,Synchronized
+2026-08-06,20260806_102856,TRV,Financials & Banking,0.22,0.55,0.43,0.2,0.35,0.146,Synchronized
+2026-08-06,20260806_102856,TSLA,Consumer Discretionary & Staples,0.42,0.47,0.63,0.09,0.402,0.196,Moderate
+2026-08-06,20260806_102856,TXN,Information Technology & AI,0.36,0.08,0.33,0.48,0.312,0.145,Synchronized
+2026-08-06,20260806_102856,UNH,Healthcare & Biotech,0.63,-0.04,0.28,-0.04,0.208,0.277,Moderate
+2026-08-06,20260806_102856,UNP,Energy & Industrials,0.34,0.4,-0.07,0.2,0.217,0.181,Moderate
+2026-08-06,20260806_102856,UPS,Energy & Industrials,0.34,0.6,0.31,0.51,0.44,0.12,Synchronized
+2026-08-06,20260806_102856,UPST,Speculative & High-Beta,0.65,0.31,0.52,0.0,0.37,0.246,Moderate
+2026-08-06,20260806_102856,USB,Financials & Banking,0.09,0.05,0.61,0.0,0.188,0.246,Moderate
+2026-08-06,20260806_102856,V,Financials & Banking,0.13,0.01,0.22,0.5,0.215,0.181,Moderate
+2026-08-06,20260806_102856,VLO,Energy & Industrials,0.41,0.18,0.12,0.0,0.178,0.149,Synchronized
+2026-08-06,20260806_102856,VRTX,Healthcare & Biotech,0.23,-0.22,0.6,0.58,0.298,0.333,Divergent
+2026-08-06,20260806_102856,WDC,Information Technology & AI,0.39,0.17,-0.22,0.2,0.135,0.222,Moderate
+2026-08-06,20260806_102856,WFC,Financials & Banking,0.63,0.12,0.54,0.32,0.402,0.198,Moderate
+2026-08-06,20260806_102856,WM,Energy & Industrials,-0.1,0.51,0.25,0.0,0.165,0.236,Moderate
+2026-08-06,20260806_102856,WMT,Consumer Discretionary & Staples,0.5,-0.12,0.32,0.8,0.375,0.333,Divergent
+2026-08-06,20260806_102856,WST,Healthcare & Biotech,0.32,0.52,-0.26,0.2,0.195,0.286,Moderate
+2026-08-06,20260806_102856,XOM,Energy & Industrials,0.24,0.26,0.45,0.52,0.368,0.12,Synchronized
+2026-08-06,20260806_102856,YUM,Consumer Discretionary & Staples,0.11,0.18,0.29,-0.2,0.095,0.182,Moderate
+2026-08-06,20260806_102856,ZTS,Healthcare & Biotech,0.4,0.28,-0.36,0.0,0.08,0.293,Moderate
+2026-08-07,20260807_075950,A,Healthcare & Biotech,0.49,0.62,0.6,0.5,0.552,0.058,Extreme
+2026-08-07,20260807_075950,AAPL,Information Technology & AI,0.55,-0.2,0.65,0.13,0.282,0.34,Divergent
+2026-08-07,20260807_075950,ABBV,Healthcare & Biotech,0.49,0.25,0.34,0.22,0.325,0.105,Synchronized
+2026-08-07,20260807_075950,ABNB,Consumer Discretionary & Staples,0.31,0.81,0.1,0.23,0.363,0.269,Moderate
+2026-08-07,20260807_075950,ABT,Healthcare & Biotech,0.38,0.26,0.09,0.2,0.232,0.105,Synchronized
+2026-08-07,20260807_075950,ACN,Information Technology & AI,0.11,0.27,0.2,0.41,0.248,0.11,Synchronized
+2026-08-07,20260807_075950,ADBE,Information Technology & AI,0.26,0.57,0.5,0.0,0.332,0.224,Moderate
+2026-08-07,20260807_075950,AIG,Financials & Banking,-0.01,0.2,0.07,-0.2,0.015,0.145,Synchronized
+2026-08-07,20260807_075950,AMAT,Information Technology & AI,0.03,-0.44,0.3,0.2,0.022,0.284,Moderate
+2026-08-07,20260807_075950,AMC,Speculative & High-Beta,0.49,0.55,-0.21,-0.8,0.008,0.554,Divergent
+2026-08-07,20260807_075950,AMD,Information Technology & AI,0.55,0.85,0.39,-0.2,0.398,0.382,Divergent
+2026-08-07,20260807_075950,AMGN,Healthcare & Biotech,0.38,0.62,0.16,0.29,0.362,0.168,Moderate
+2026-08-07,20260807_075950,AMP,Financials & Banking,0.69,0.12,0.33,0.2,0.335,0.218,Moderate
+2026-08-07,20260807_075950,AMZN,Information Technology & AI,0.68,-0.29,-0.22,0.2,0.093,0.388,Divergent
+2026-08-07,20260807_075950,ANET,Information Technology & AI,0.43,0.21,0.42,0.2,0.315,0.11,Synchronized
+2026-08-07,20260807_075950,APD,Energy & Industrials,0.41,0.3,0.24,0.2,0.288,0.079,Extreme
+2026-08-07,20260807_075950,ARM,Information Technology & AI,0.18,-0.06,0.15,0.2,0.118,0.104,Synchronized
+2026-08-07,20260807_075950,AVGO,Information Technology & AI,0.21,0.37,0.45,-0.21,0.205,0.255,Moderate
+2026-08-07,20260807_075950,AXP,Financials & Banking,0.4,-0.02,0.07,-0.2,0.062,0.218,Moderate
+2026-08-07,20260807_075950,AZO,Consumer Discretionary & Staples,0.04,-0.16,0.34,0.2,0.105,0.186,Moderate
+2026-08-07,20260807_075950,BA,Energy & Industrials,0.48,0.11,0.81,0.2,0.4,0.273,Moderate
+2026-08-07,20260807_075950,BAC,Financials & Banking,0.42,0.53,0.53,-0.2,0.32,0.304,Divergent
+2026-08-07,20260807_075950,BB,Speculative & High-Beta,0.57,0.04,-0.12,0.0,0.122,0.265,Moderate
+2026-08-07,20260807_075950,BBBY,Speculative & High-Beta,0.33,-0.02,0.75,0.2,0.315,0.281,Moderate
+2026-08-07,20260807_075950,BBY,Consumer Discretionary & Staples,0.35,0.36,-0.03,0.08,0.19,0.17,Moderate
+2026-08-07,20260807_075950,BDX,Healthcare & Biotech,0.58,0.39,0.34,-0.2,0.278,0.29,Moderate
+2026-08-07,20260807_075950,BK,Financials & Banking,0.59,0.52,0.22,0.0,0.332,0.237,Moderate
+2026-08-07,20260807_075950,BKNG,Consumer Discretionary & Staples,0.59,-0.26,0.01,0.2,0.135,0.309,Divergent
+2026-08-07,20260807_075950,BLK,Financials & Banking,0.02,0.08,0.14,0.0,0.06,0.055,Synchronized
+2026-08-07,20260807_075950,BMY,Healthcare & Biotech,0.07,0.67,0.08,0.2,0.255,0.245,Moderate
+2026-08-07,20260807_075950,BSX,Healthcare & Biotech,0.52,0.05,0.42,-0.2,0.198,0.289,Moderate
+2026-08-07,20260807_075950,C,Financials & Banking,0.34,0.06,-0.16,0.2,0.11,0.185,Moderate
+2026-08-07,20260807_075950,CARR,Energy & Industrials,0.43,0.56,0.52,0.2,0.428,0.14,Synchronized
+2026-08-07,20260807_075950,CAT,Energy & Industrials,0.35,0.29,0.43,0.2,0.317,0.084,Extreme
+2026-08-07,20260807_075950,CB,Financials & Banking,0.16,-0.15,0.57,0.5,0.27,0.288,Moderate
+2026-08-07,20260807_075950,CBOE,Financials & Banking,0.38,0.57,0.23,0.0,0.295,0.209,Moderate
+2026-08-07,20260807_075950,CDNS,Information Technology & AI,0.59,0.51,0.44,0.0,0.385,0.229,Moderate
+2026-08-07,20260807_075950,CI,Healthcare & Biotech,0.62,0.1,0.05,0.5,0.318,0.247,Moderate
+2026-08-07,20260807_075950,CL,Consumer Discretionary & Staples,0.61,0.64,0.38,0.5,0.532,0.102,Synchronized
+2026-08-07,20260807_075950,CME,Financials & Banking,0.17,0.28,0.63,0.2,0.32,0.183,Moderate
+2026-08-07,20260807_075950,CMG,Consumer Discretionary & Staples,0.36,0.11,0.5,0.3,0.318,0.14,Synchronized
+2026-08-07,20260807_075950,COF,Financials & Banking,0.58,0.29,0.3,-0.2,0.242,0.281,Moderate
+2026-08-07,20260807_075950,COIN,Speculative & High-Beta,0.48,0.73,-0.01,0.16,0.34,0.286,Moderate
+2026-08-07,20260807_075950,COP,Energy & Industrials,0.82,0.41,0.64,0.04,0.478,0.291,Moderate
+2026-08-07,20260807_075950,COR,Healthcare & Biotech,0.21,-0.08,0.18,0.3,0.152,0.141,Synchronized
+2026-08-07,20260807_075950,COST,Consumer Discretionary & Staples,0.56,0.0,0.19,0.0,0.188,0.229,Moderate
+2026-08-07,20260807_075950,CRM,Information Technology & AI,0.57,0.27,0.73,0.7,0.567,0.182,Moderate
+2026-08-07,20260807_075950,CSCO,Information Technology & AI,0.29,0.17,0.35,0.58,0.348,0.149,Synchronized
+2026-08-07,20260807_075950,CVNA,Speculative & High-Beta,0.37,0.22,0.23,0.86,0.42,0.261,Moderate
+2026-08-07,20260807_075950,CVS,Healthcare & Biotech,0.48,0.22,0.15,0.2,0.262,0.128,Synchronized
+2026-08-07,20260807_075950,CVX,Energy & Industrials,0.2,0.39,0.12,0.24,0.238,0.098,Synchronized
+2026-08-07,20260807_075950,DE,Energy & Industrials,0.45,0.77,0.55,0.2,0.492,0.205,Moderate
+2026-08-07,20260807_075950,DELL,Information Technology & AI,0.39,0.35,0.21,-0.2,0.188,0.233,Moderate
+2026-08-07,20260807_075950,DFS,Financials & Banking,0.68,0.47,0.14,0.32,0.402,0.198,Moderate
+2026-08-07,20260807_075950,DG,Consumer Discretionary & Staples,0.52,0.39,-0.02,0.0,0.222,0.237,Moderate
+2026-08-07,20260807_075950,DHR,Healthcare & Biotech,0.37,0.43,0.38,0.27,0.363,0.058,Extreme
+2026-08-07,20260807_075950,DKNG,Speculative & High-Beta,0.36,0.26,0.16,0.31,0.272,0.074,Extreme
+2026-08-07,20260807_075950,DLTR,Consumer Discretionary & Staples,0.54,0.22,0.17,0.2,0.283,0.15,Moderate
+2026-08-07,20260807_075950,DXCM,Healthcare & Biotech,0.23,-0.02,0.37,0.2,0.195,0.14,Synchronized
+2026-08-07,20260807_075950,ECL,Energy & Industrials,0.26,0.51,0.6,0.2,0.392,0.167,Moderate
+2026-08-07,20260807_075950,EL,Consumer Discretionary & Staples,0.5,0.32,0.03,0.0,0.213,0.208,Moderate
+2026-08-07,20260807_075950,ELV,Healthcare & Biotech,0.42,0.39,0.67,0.2,0.42,0.167,Moderate
+2026-08-07,20260807_075950,EMR,Energy & Industrials,0.59,0.34,0.17,0.17,0.317,0.172,Moderate
+2026-08-07,20260807_075950,EOG,Energy & Industrials,0.71,0.65,0.48,0.3,0.535,0.16,Moderate
+2026-08-07,20260807_075950,ETN,Energy & Industrials,0.55,0.0,0.38,0.29,0.305,0.199,Moderate
+2026-08-07,20260807_075950,EW,Healthcare & Biotech,0.25,0.62,0.21,0.0,0.27,0.223,Moderate
+2026-08-07,20260807_075950,FDX,Energy & Industrials,0.18,0.57,0.68,0.2,0.408,0.221,Moderate
+2026-08-07,20260807_075950,FITB,Financials & Banking,0.07,-0.23,0.29,0.0,0.032,0.186,Moderate
+2026-08-07,20260807_075950,FTNT,Information Technology & AI,0.2,0.37,0.39,0.0,0.24,0.157,Moderate
+2026-08-07,20260807_075950,GD,Energy & Industrials,0.22,0.51,0.22,0.5,0.362,0.143,Synchronized
+2026-08-07,20260807_075950,GE,Energy & Industrials,0.65,0.43,0.43,0.43,0.485,0.095,Extreme
+2026-08-07,20260807_075950,GILD,Healthcare & Biotech,0.5,0.22,0.42,-0.1,0.26,0.232,Moderate
+2026-08-07,20260807_075950,GIS,Consumer Discretionary & Staples,0.42,0.08,0.31,0.24,0.262,0.123,Synchronized
+2026-08-07,20260807_075950,GME,Speculative & High-Beta,0.72,-0.11,0.23,0.36,0.3,0.297,Moderate
+2026-08-07,20260807_075950,GOOGL,Information Technology & AI,0.68,0.48,0.48,0.22,0.465,0.163,Moderate
+2026-08-07,20260807_075950,GS,Financials & Banking,0.38,0.27,0.24,0.2,0.272,0.067,Extreme
+2026-08-07,20260807_075950,HCA,Healthcare & Biotech,0.13,0.03,0.27,0.51,0.235,0.18,Moderate
+2026-08-07,20260807_075950,HD,Consumer Discretionary & Staples,0.31,-0.11,0.44,0.2,0.21,0.203,Moderate
+2026-08-07,20260807_075950,HES,Energy & Industrials,0.15,0.22,0.24,0.17,0.195,0.036,Synchronized
+2026-08-07,20260807_075950,HIG,Financials & Banking,0.69,0.42,0.25,0.3,0.415,0.17,Moderate
+2026-08-07,20260807_075950,HLT,Consumer Discretionary & Staples,0.59,-0.14,0.17,0.2,0.205,0.259,Moderate
+2026-08-07,20260807_075950,HON,Energy & Industrials,0.48,0.22,0.36,0.62,0.42,0.148,Synchronized
+2026-08-07,20260807_075950,HOOD,Speculative & High-Beta,0.2,-0.27,0.36,0.55,0.21,0.304,Divergent
+2026-08-07,20260807_075950,HPQ,Information Technology & AI,0.19,-0.1,0.08,-0.13,0.01,0.131,Synchronized
+2026-08-07,20260807_075950,HSY,Consumer Discretionary & Staples,0.44,0.45,0.58,0.74,0.552,0.122,Synchronized
+2026-08-07,20260807_075950,HUM,Healthcare & Biotech,0.22,0.5,0.73,0.3,0.438,0.197,Moderate
+2026-08-07,20260807_075950,IBM,Information Technology & AI,-0.01,-0.04,-0.15,0.2,0.0,0.127,Synchronized
+2026-08-07,20260807_075950,ICE,Financials & Banking,0.62,0.33,0.01,0.03,0.248,0.25,Moderate
+2026-08-07,20260807_075950,IDXX,Healthcare & Biotech,0.29,0.41,0.28,0.29,0.318,0.054,Extreme
+2026-08-07,20260807_075950,INTC,Information Technology & AI,-0.35,0.27,0.71,-0.07,0.14,0.396,Divergent
+2026-08-07,20260807_075950,INTU,Information Technology & AI,0.68,-0.03,0.71,-0.8,0.14,0.618,Divergent
+2026-08-07,20260807_075950,IONQ,Speculative & High-Beta,0.44,0.19,0.37,-0.5,0.125,0.372,Divergent
+2026-08-07,20260807_075950,IQV,Healthcare & Biotech,0.21,0.37,0.35,0.0,0.232,0.148,Synchronized
+2026-08-07,20260807_075950,ISRG,Healthcare & Biotech,0.7,0.58,0.01,0.0,0.322,0.32,Divergent
+2026-08-07,20260807_075950,IT,Information Technology & AI,0.38,-0.5,0.57,0.3,0.188,0.409,Divergent
+2026-08-07,20260807_075950,ITW,Energy & Industrials,0.41,0.21,0.42,0.2,0.31,0.105,Synchronized
+2026-08-07,20260807_075950,JCI,Energy & Industrials,0.4,0.72,0.09,0.0,0.303,0.283,Moderate
+2026-08-07,20260807_075950,JNJ,Healthcare & Biotech,0.12,-0.01,-0.05,0.2,0.065,0.1,Synchronized
+2026-08-07,20260807_075950,JPM,Financials & Banking,0.65,-0.2,-0.05,0.54,0.235,0.366,Divergent
+2026-08-07,20260807_075950,K,Consumer Discretionary & Staples,0.61,0.1,0.18,0.5,0.348,0.213,Moderate
+2026-08-07,20260807_075950,KEY,Financials & Banking,0.39,0.42,0.37,0.0,0.295,0.171,Moderate
+2026-08-07,20260807_075950,KLAC,Information Technology & AI,0.29,0.46,0.43,0.0,0.295,0.182,Moderate
+2026-08-07,20260807_075950,KMB,Consumer Discretionary & Staples,0.36,0.37,0.51,0.46,0.425,0.063,Extreme
+2026-08-07,20260807_075950,KMI,Energy & Industrials,0.51,-0.14,0.03,0.2,0.15,0.24,Moderate
+2026-08-07,20260807_075950,KO,Consumer Discretionary & Staples,0.26,0.48,1.0,0.2,0.485,0.315,Divergent
+2026-08-07,20260807_075950,KOSS,Speculative & High-Beta,0.3,0.1,0.35,0.0,0.188,0.143,Synchronized
+2026-08-07,20260807_075950,KR,Consumer Discretionary & Staples,0.42,-0.13,0.61,0.2,0.275,0.275,Moderate
+2026-08-07,20260807_075950,LCID,Speculative & High-Beta,0.8,0.1,0.32,0.07,0.322,0.292,Moderate
+2026-08-07,20260807_075950,LIN,Energy & Industrials,0.39,0.24,0.19,0.0,0.205,0.139,Synchronized
+2026-08-07,20260807_075950,LLY,Healthcare & Biotech,0.22,-0.09,0.27,0.2,0.15,0.141,Synchronized
+2026-08-07,20260807_075950,LMT,Energy & Industrials,0.38,0.24,0.84,0.2,0.415,0.254,Moderate
+2026-08-07,20260807_075950,LOW,Consumer Discretionary & Staples,0.22,-0.08,0.09,-0.5,-0.068,0.271,Moderate
+2026-08-07,20260807_075950,LRCX,Information Technology & AI,0.4,0.52,0.06,0.2,0.295,0.177,Moderate
+2026-08-07,20260807_075950,MA,Financials & Banking,0.34,0.68,0.64,0.0,0.415,0.273,Moderate
+2026-08-07,20260807_075950,MAR,Consumer Discretionary & Staples,0.51,0.57,0.31,0.5,0.473,0.098,Extreme
+2026-08-07,20260807_075950,MARA,Speculative & High-Beta,0.49,0.04,0.19,0.0,0.18,0.192,Moderate
+2026-08-07,20260807_075950,MCD,Consumer Discretionary & Staples,0.68,0.42,-0.43,0.38,0.263,0.416,Divergent
+2026-08-07,20260807_075950,MCHP,Information Technology & AI,0.22,0.07,0.24,0.0,0.132,0.101,Synchronized
+2026-08-07,20260807_075950,MCK,Healthcare & Biotech,0.65,0.19,0.31,0.56,0.428,0.185,Moderate
+2026-08-07,20260807_075950,MCO,Financials & Banking,0.46,0.37,0.12,0.2,0.288,0.134,Synchronized
+2026-08-07,20260807_075950,MDLZ,Consumer Discretionary & Staples,0.57,0.3,0.2,0.26,0.332,0.142,Synchronized
+2026-08-07,20260807_075950,MDT,Healthcare & Biotech,0.32,0.49,0.15,0.5,0.365,0.143,Synchronized
+2026-08-07,20260807_075950,MET,Financials & Banking,0.34,0.59,0.52,0.0,0.362,0.228,Moderate
+2026-08-07,20260807_075950,META,Information Technology & AI,0.68,0.34,0.08,0.64,0.435,0.243,Moderate
+2026-08-07,20260807_075950,MMM,Energy & Industrials,0.66,0.2,-0.15,0.58,0.322,0.323,Divergent
+2026-08-07,20260807_075950,MO,Consumer Discretionary & Staples,0.44,0.22,0.29,0.3,0.312,0.08,Extreme
+2026-08-07,20260807_075950,MPC,Energy & Industrials,0.27,0.4,0.41,0.5,0.395,0.082,Extreme
+2026-08-07,20260807_075950,MPWR,Information Technology & AI,0.48,-0.01,0.29,0.48,0.31,0.2,Moderate
+2026-08-07,20260807_075950,MRK,Healthcare & Biotech,0.42,0.56,0.42,0.3,0.425,0.092,Extreme
+2026-08-07,20260807_075950,MS,Financials & Banking,0.48,-0.07,0.59,0.2,0.3,0.257,Moderate
+2026-08-07,20260807_075950,MSFT,Information Technology & AI,0.38,0.08,0.28,0.3,0.26,0.11,Synchronized
+2026-08-07,20260807_075950,MSTR,Speculative & High-Beta,0.14,0.65,0.39,0.2,0.345,0.199,Moderate
+2026-08-07,20260807_075950,MTD,Healthcare & Biotech,0.67,0.32,-0.02,0.0,0.242,0.281,Moderate
+2026-08-07,20260807_075950,MU,Information Technology & AI,0.68,0.76,0.65,0.0,0.522,0.304,Divergent
+2026-08-07,20260807_075950,NKE,Consumer Discretionary & Staples,0.59,0.21,0.38,0.24,0.355,0.15,Moderate
+2026-08-07,20260807_075950,NOC,Energy & Industrials,0.46,0.03,0.51,0.2,0.3,0.195,Moderate
+2026-08-07,20260807_075950,NOW,Information Technology & AI,0.41,0.46,0.15,0.0,0.255,0.188,Moderate
+2026-08-07,20260807_075950,NTRS,Financials & Banking,0.26,0.25,0.41,0.0,0.23,0.147,Synchronized
+2026-08-07,20260807_075950,NVDA,Information Technology & AI,0.78,0.8,0.16,0.47,0.552,0.262,Moderate
+2026-08-07,20260807_075950,NXPI,Information Technology & AI,0.12,0.99,0.11,0.2,0.355,0.368,Divergent
+2026-08-07,20260807_075950,ON,Information Technology & AI,0.23,0.32,0.23,0.0,0.195,0.118,Synchronized
+2026-08-07,20260807_075950,ORCL,Information Technology & AI,0.17,0.02,-0.18,0.3,0.078,0.179,Moderate
+2026-08-07,20260807_075950,ORLY,Consumer Discretionary & Staples,0.39,0.76,0.0,0.0,0.288,0.316,Divergent
+2026-08-07,20260807_075950,OXY,Energy & Industrials,0.52,-0.15,0.37,0.63,0.342,0.299,Moderate
+2026-08-07,20260807_075950,PANW,Information Technology & AI,0.35,0.73,0.08,0.66,0.455,0.259,Moderate
+2026-08-07,20260807_075950,PEP,Consumer Discretionary & Staples,0.38,-0.26,0.31,-0.05,0.095,0.262,Moderate
+2026-08-07,20260807_075950,PFE,Healthcare & Biotech,0.33,0.37,0.25,0.3,0.312,0.044,Extreme
+2026-08-07,20260807_075950,PG,Consumer Discretionary & Staples,0.39,0.38,0.6,0.3,0.418,0.111,Synchronized
+2026-08-07,20260807_075950,PH,Energy & Industrials,0.27,0.03,0.74,0.5,0.385,0.264,Moderate
+2026-08-07,20260807_075950,PLTR,Speculative & High-Beta,0.52,0.29,-0.06,0.17,0.23,0.209,Moderate
+2026-08-07,20260807_075950,PM,Consumer Discretionary & Staples,0.35,0.04,-0.01,0.2,0.145,0.142,Synchronized
+2026-08-07,20260807_075950,PNC,Financials & Banking,0.4,0.48,0.22,0.2,0.325,0.119,Synchronized
+2026-08-07,20260807_075950,PRU,Financials & Banking,0.33,0.27,0.32,0.5,0.355,0.087,Extreme
+2026-08-07,20260807_075950,PSX,Energy & Industrials,0.09,0.95,0.36,-0.2,0.3,0.424,Divergent
+2026-08-07,20260807_075950,PYPL,Financials & Banking,0.22,-0.18,0.24,-0.13,0.038,0.193,Moderate
+2026-08-07,20260807_075950,QCOM,Information Technology & AI,0.54,0.54,0.59,0.46,0.532,0.047,Extreme
+2026-08-07,20260807_075950,RBLX,Speculative & High-Beta,0.45,0.08,-0.22,-0.21,0.025,0.273,Moderate
+2026-08-07,20260807_075950,REGN,Healthcare & Biotech,0.84,0.19,0.13,0.72,0.47,0.314,Divergent
+2026-08-07,20260807_075950,RF,Financials & Banking,0.41,0.24,0.49,0.5,0.41,0.104,Synchronized
+2026-08-07,20260807_075950,RIOT,Speculative & High-Beta,0.46,0.62,0.34,0.44,0.465,0.1,Synchronized
+2026-08-07,20260807_075950,RIVN,Speculative & High-Beta,0.14,0.52,0.06,0.8,0.38,0.298,Moderate
+2026-08-07,20260807_075950,RMD,Healthcare & Biotech,0.4,-0.03,0.55,-0.2,0.18,0.306,Divergent
+2026-08-07,20260807_075950,ROKU,Speculative & High-Beta,0.41,0.28,0.29,0.29,0.318,0.054,Extreme
+2026-08-07,20260807_075950,ROSS,Consumer Discretionary & Staples,0.36,0.53,0.21,0.26,0.34,0.122,Synchronized
+2026-08-07,20260807_075950,RSG,Energy & Industrials,0.71,0.49,0.39,0.37,0.49,0.135,Synchronized
+2026-08-07,20260807_075950,SBUX,Consumer Discretionary & Staples,0.22,-0.17,0.12,0.2,0.092,0.156,Moderate
+2026-08-07,20260807_075950,SCHW,Financials & Banking,0.48,0.44,0.27,0.33,0.38,0.084,Extreme
+2026-08-07,20260807_075950,SHW,Energy & Industrials,0.45,-0.11,-0.18,0.2,0.09,0.252,Moderate
+2026-08-07,20260807_075950,SLB,Energy & Industrials,0.38,0.3,0.15,0.3,0.282,0.083,Extreme
+2026-08-07,20260807_075950,SMCI,Information Technology & AI,0.5,0.43,0.2,0.2,0.332,0.135,Synchronized
+2026-08-07,20260807_075950,SNPS,Information Technology & AI,0.35,0.46,0.42,0.2,0.358,0.099,Extreme
+2026-08-07,20260807_075950,SOFI,Speculative & High-Beta,0.29,0.36,0.58,0.75,0.495,0.182,Moderate
+2026-08-07,20260807_075950,SPGI,Financials & Banking,0.32,0.3,0.61,0.65,0.47,0.161,Moderate
+2026-08-07,20260807_075950,STT,Financials & Banking,0.55,0.36,-0.09,0.2,0.255,0.235,Moderate
+2026-08-07,20260807_075950,STX,Information Technology & AI,0.48,0.57,0.59,-0.6,0.26,0.498,Divergent
+2026-08-07,20260807_075950,SYK,Healthcare & Biotech,0.64,0.66,0.46,-0.01,0.438,0.27,Moderate
+2026-08-07,20260807_075950,TEL,Information Technology & AI,0.52,0.17,-0.07,0.45,0.268,0.235,Moderate
+2026-08-07,20260807_075950,TFC,Financials & Banking,0.58,0.04,0.53,-0.01,0.285,0.271,Moderate
+2026-08-07,20260807_075950,TGT,Consumer Discretionary & Staples,0.08,0.23,0.42,0.28,0.252,0.122,Synchronized
+2026-08-07,20260807_075950,TJX,Consumer Discretionary & Staples,0.6,0.14,0.26,0.2,0.3,0.178,Moderate
+2026-08-07,20260807_075950,TMO,Healthcare & Biotech,0.65,0.5,0.22,0.28,0.412,0.172,Moderate
+2026-08-07,20260807_075950,TRV,Financials & Banking,0.39,0.67,-0.02,0.2,0.31,0.253,Moderate
+2026-08-07,20260807_075950,TSLA,Consumer Discretionary & Staples,0.58,-0.12,0.12,-0.1,0.12,0.282,Moderate
+2026-08-07,20260807_075950,TXN,Information Technology & AI,0.14,0.23,0.2,0.18,0.188,0.033,Synchronized
+2026-08-07,20260807_075950,UNH,Healthcare & Biotech,0.28,0.04,0.49,0.48,0.322,0.183,Moderate
+2026-08-07,20260807_075950,UNP,Energy & Industrials,0.54,0.44,-0.01,0.2,0.292,0.214,Moderate
+2026-08-07,20260807_075950,UPS,Energy & Industrials,0.2,0.15,0.27,0.17,0.198,0.045,Synchronized
+2026-08-07,20260807_075950,UPST,Speculative & High-Beta,0.55,0.25,0.7,0.0,0.375,0.27,Moderate
+2026-08-07,20260807_075950,USB,Financials & Banking,0.59,0.76,0.52,0.0,0.468,0.284,Moderate
+2026-08-07,20260807_075950,V,Financials & Banking,0.65,0.15,0.37,0.5,0.418,0.183,Moderate
+2026-08-07,20260807_075950,VLO,Energy & Industrials,0.49,0.61,-0.05,0.0,0.262,0.291,Moderate
+2026-08-07,20260807_075950,VRTX,Healthcare & Biotech,0.05,0.06,0.52,0.66,0.322,0.272,Moderate
+2026-08-07,20260807_075950,WDC,Information Technology & AI,0.24,-0.06,-0.07,0.2,0.078,0.143,Synchronized
+2026-08-07,20260807_075950,WFC,Financials & Banking,0.42,0.08,0.19,0.36,0.262,0.135,Synchronized
+2026-08-07,20260807_075950,WM,Energy & Industrials,0.44,0.25,-0.18,0.0,0.128,0.236,Moderate
+2026-08-07,20260807_075950,WMT,Consumer Discretionary & Staples,0.46,-0.04,-0.05,0.8,0.293,0.358,Divergent
+2026-08-07,20260807_075950,WST,Healthcare & Biotech,0.34,0.63,0.15,0.2,0.33,0.187,Moderate
+2026-08-07,20260807_075950,XOM,Energy & Industrials,-0.04,0.08,1.0,0.3,0.335,0.403,Divergent
+2026-08-07,20260807_075950,YUM,Consumer Discretionary & Staples,0.32,0.48,0.86,-0.2,0.365,0.381,Divergent
+2026-08-07,20260807_075950,ZTS,Healthcare & Biotech,0.59,0.33,0.33,0.0,0.312,0.209,Moderate
+2026-08-08,20260808_185212,A,Healthcare & Biotech,0.32,0.5,-0.03,0.5,0.322,0.216,Moderate
+2026-08-08,20260808_185212,AAPL,Information Technology & AI,0.75,0.65,0.23,0.72,0.587,0.21,Moderate
+2026-08-08,20260808_185212,ABBV,Healthcare & Biotech,0.32,0.4,-0.01,0.23,0.235,0.154,Moderate
+2026-08-08,20260808_185212,ABNB,Consumer Discretionary & Staples,-0.07,0.67,0.28,0.45,0.332,0.27,Moderate
+2026-08-08,20260808_185212,ABT,Healthcare & Biotech,0.57,0.35,0.41,0.2,0.382,0.133,Synchronized
+2026-08-08,20260808_185212,ACN,Information Technology & AI,0.54,0.24,0.13,0.13,0.26,0.168,Moderate
+2026-08-08,20260808_185212,ADBE,Information Technology & AI,0.72,0.23,-0.14,0.0,0.202,0.327,Divergent
+2026-08-08,20260808_185212,AIG,Financials & Banking,0.26,0.89,0.02,0.4,0.392,0.318,Divergent
+2026-08-08,20260808_185212,AMAT,Information Technology & AI,0.33,0.57,0.43,0.2,0.382,0.136,Synchronized
+2026-08-08,20260808_185212,AMC,Speculative & High-Beta,-0.01,0.65,-0.02,-0.8,-0.045,0.514,Divergent
+2026-08-08,20260808_185212,AMD,Information Technology & AI,0.37,0.43,0.68,-0.2,0.32,0.322,Divergent
+2026-08-08,20260808_185212,AMGN,Healthcare & Biotech,0.32,0.16,0.25,-0.41,0.08,0.289,Moderate
+2026-08-08,20260808_185212,AMP,Financials & Banking,0.37,0.18,0.17,0.28,0.25,0.082,Synchronized
+2026-08-08,20260808_185212,AMZN,Information Technology & AI,0.46,-0.09,0.09,-0.27,0.047,0.27,Moderate
+2026-08-08,20260808_185212,ANET,Information Technology & AI,0.46,0.37,0.29,0.42,0.385,0.063,Extreme
+2026-08-08,20260808_185212,APD,Energy & Industrials,0.12,0.25,-0.17,0.2,0.1,0.163,Moderate
+2026-08-08,20260808_185212,ARM,Information Technology & AI,0.44,0.46,0.33,0.2,0.358,0.104,Synchronized
+2026-08-08,20260808_185212,AVGO,Information Technology & AI,-0.04,0.13,0.7,0.4,0.298,0.28,Moderate
+2026-08-08,20260808_185212,AXP,Financials & Banking,0.23,0.63,0.52,-0.2,0.295,0.321,Divergent
+2026-08-08,20260808_185212,AZO,Consumer Discretionary & Staples,0.46,0.71,0.42,0.2,0.447,0.181,Moderate
+2026-08-08,20260808_185212,BA,Energy & Industrials,0.47,0.26,0.38,0.2,0.327,0.105,Synchronized
+2026-08-08,20260808_185212,BAC,Financials & Banking,0.55,0.21,-0.0,-0.2,0.14,0.278,Moderate
+2026-08-08,20260808_185212,BB,Speculative & High-Beta,0.41,0.55,0.26,0.0,0.305,0.204,Moderate
+2026-08-08,20260808_185212,BBBY,Speculative & High-Beta,0.1,0.54,0.27,0.0,0.228,0.205,Moderate
+2026-08-08,20260808_185212,BBY,Consumer Discretionary & Staples,0.45,-0.04,0.61,-0.18,0.21,0.329,Divergent
+2026-08-08,20260808_185212,BDX,Healthcare & Biotech,0.5,-0.05,0.74,-0.2,0.248,0.386,Divergent
+2026-08-08,20260808_185212,BK,Financials & Banking,-0.03,0.33,0.12,0.0,0.105,0.142,Synchronized
+2026-08-08,20260808_185212,BKNG,Consumer Discretionary & Staples,0.58,0.22,0.44,0.0,0.31,0.22,Moderate
+2026-08-08,20260808_185212,BLK,Financials & Banking,0.48,-0.18,0.58,0.64,0.38,0.328,Divergent
+2026-08-08,20260808_185212,BMY,Healthcare & Biotech,0.31,0.27,0.65,0.0,0.308,0.231,Moderate
+2026-08-08,20260808_185212,BSX,Healthcare & Biotech,0.1,0.54,-0.15,-0.2,0.072,0.293,Moderate
+2026-08-08,20260808_185212,C,Financials & Banking,0.52,0.03,0.09,0.0,0.16,0.21,Moderate
+2026-08-08,20260808_185212,CARR,Energy & Industrials,0.38,0.26,0.67,0.2,0.378,0.181,Moderate
+2026-08-08,20260808_185212,CAT,Energy & Industrials,0.54,0.61,0.24,0.2,0.397,0.18,Moderate
+2026-08-08,20260808_185212,CB,Financials & Banking,0.3,0.07,0.38,0.5,0.312,0.157,Moderate
+2026-08-08,20260808_185212,CBOE,Financials & Banking,0.49,0.06,0.54,0.0,0.272,0.244,Moderate
+2026-08-08,20260808_185212,CDNS,Information Technology & AI,0.05,-0.17,0.67,0.0,0.138,0.318,Divergent
+2026-08-08,20260808_185212,CI,Healthcare & Biotech,0.67,0.06,0.26,0.5,0.372,0.232,Moderate
+2026-08-08,20260808_185212,CL,Consumer Discretionary & Staples,0.4,0.57,0.07,0.5,0.385,0.192,Moderate
+2026-08-08,20260808_185212,CME,Financials & Banking,0.55,0.09,0.64,0.2,0.37,0.231,Moderate
+2026-08-08,20260808_185212,CMG,Consumer Discretionary & Staples,0.92,0.35,0.44,0.54,0.562,0.217,Moderate
+2026-08-08,20260808_185212,COF,Financials & Banking,0.26,0.49,0.07,-0.2,0.155,0.253,Moderate
+2026-08-08,20260808_185212,COIN,Speculative & High-Beta,0.3,-0.1,0.22,0.54,0.24,0.229,Moderate
+2026-08-08,20260808_185212,COP,Energy & Industrials,0.56,0.24,0.39,0.64,0.458,0.155,Moderate
+2026-08-08,20260808_185212,COR,Healthcare & Biotech,0.33,0.41,0.12,0.58,0.36,0.165,Moderate
+2026-08-08,20260808_185212,COST,Consumer Discretionary & Staples,0.24,0.67,0.05,0.59,0.388,0.253,Moderate
+2026-08-08,20260808_185212,CRM,Information Technology & AI,0.33,0.46,0.11,0.7,0.4,0.214,Moderate
+2026-08-08,20260808_185212,CSCO,Information Technology & AI,0.43,0.51,0.27,-0.09,0.28,0.23,Moderate
+2026-08-08,20260808_185212,CVNA,Speculative & High-Beta,0.31,0.16,0.74,0.14,0.338,0.241,Moderate
+2026-08-08,20260808_185212,CVS,Healthcare & Biotech,0.27,0.12,0.24,0.2,0.208,0.056,Synchronized
+2026-08-08,20260808_185212,CVX,Energy & Industrials,0.37,0.52,0.06,0.47,0.355,0.179,Moderate
+2026-08-08,20260808_185212,DE,Energy & Industrials,0.33,0.36,0.45,0.2,0.335,0.09,Extreme
+2026-08-08,20260808_185212,DELL,Information Technology & AI,0.74,-0.01,0.07,-0.2,0.15,0.354,Divergent
+2026-08-08,20260808_185212,DFS,Financials & Banking,0.53,0.2,0.42,0.28,0.358,0.127,Synchronized
+2026-08-08,20260808_185212,DG,Consumer Discretionary & Staples,0.19,0.48,0.53,0.0,0.3,0.216,Moderate
+2026-08-08,20260808_185212,DHR,Healthcare & Biotech,0.23,0.06,0.36,0.14,0.198,0.111,Synchronized
+2026-08-08,20260808_185212,DKNG,Speculative & High-Beta,0.81,0.13,0.46,0.39,0.448,0.243,Moderate
+2026-08-08,20260808_185212,DLTR,Consumer Discretionary & Staples,0.11,0.35,0.14,0.2,0.2,0.092,Synchronized
+2026-08-08,20260808_185212,DXCM,Healthcare & Biotech,0.44,0.01,0.49,0.0,0.235,0.231,Moderate
+2026-08-08,20260808_185212,ECL,Energy & Industrials,0.42,0.63,0.18,0.2,0.358,0.183,Moderate
+2026-08-08,20260808_185212,EL,Consumer Discretionary & Staples,0.72,0.23,0.42,0.0,0.342,0.264,Moderate
+2026-08-08,20260808_185212,ELV,Healthcare & Biotech,0.35,0.32,0.46,0.0,0.282,0.171,Moderate
+2026-08-08,20260808_185212,EMR,Energy & Industrials,0.25,0.6,0.65,0.27,0.442,0.183,Moderate
+2026-08-08,20260808_185212,EOG,Energy & Industrials,0.61,0.4,0.33,0.48,0.455,0.104,Synchronized
+2026-08-08,20260808_185212,ETN,Energy & Industrials,0.2,0.26,0.31,0.61,0.345,0.158,Moderate
+2026-08-08,20260808_185212,EW,Healthcare & Biotech,0.37,0.25,0.18,0.0,0.2,0.134,Synchronized
+2026-08-08,20260808_185212,FDX,Energy & Industrials,0.89,0.42,0.31,-0.1,0.38,0.352,Divergent
+2026-08-08,20260808_185212,FITB,Financials & Banking,0.41,0.41,-0.19,0.55,0.295,0.286,Moderate
+2026-08-08,20260808_185212,FTNT,Information Technology & AI,0.38,0.51,-0.04,0.0,0.212,0.237,Moderate
+2026-08-08,20260808_185212,GD,Energy & Industrials,0.77,-0.24,0.01,0.5,0.26,0.397,Divergent
+2026-08-08,20260808_185212,GE,Energy & Industrials,0.86,0.08,0.83,0.04,0.452,0.393,Divergent
+2026-08-08,20260808_185212,GILD,Healthcare & Biotech,0.77,0.22,-0.04,0.23,0.295,0.295,Moderate
+2026-08-08,20260808_185212,GIS,Consumer Discretionary & Staples,0.12,0.45,-0.06,0.71,0.305,0.297,Moderate
+2026-08-08,20260808_185212,GME,Speculative & High-Beta,0.47,0.31,-0.2,0.27,0.213,0.25,Moderate
+2026-08-08,20260808_185212,GOOGL,Information Technology & AI,0.71,0.31,0.58,-0.03,0.392,0.283,Moderate
+2026-08-08,20260808_185212,GS,Financials & Banking,0.48,0.46,0.21,0.2,0.337,0.133,Synchronized
+2026-08-08,20260808_185212,HCA,Healthcare & Biotech,0.33,0.04,-0.18,0.3,0.122,0.208,Moderate
+2026-08-08,20260808_185212,HD,Consumer Discretionary & Staples,0.48,0.16,0.83,0.2,0.418,0.268,Moderate
+2026-08-08,20260808_185212,HES,Energy & Industrials,0.53,0.11,0.38,0.62,0.41,0.193,Moderate
+2026-08-08,20260808_185212,HIG,Financials & Banking,0.34,0.34,0.58,0.3,0.39,0.111,Synchronized
+2026-08-08,20260808_185212,HLT,Consumer Discretionary & Staples,0.2,0.84,0.37,0.24,0.413,0.255,Moderate
+2026-08-08,20260808_185212,HON,Energy & Industrials,0.57,0.91,0.68,0.43,0.648,0.176,Moderate
+2026-08-08,20260808_185212,HOOD,Speculative & High-Beta,0.33,-0.12,0.61,-0.01,0.202,0.288,Moderate
+2026-08-08,20260808_185212,HPQ,Information Technology & AI,0.2,0.15,0.03,0.45,0.208,0.153,Moderate
+2026-08-08,20260808_185212,HSY,Consumer Discretionary & Staples,0.67,0.41,0.79,0.2,0.518,0.229,Moderate
+2026-08-08,20260808_185212,HUM,Healthcare & Biotech,0.34,0.24,0.27,0.3,0.288,0.037,Extreme
+2026-08-08,20260808_185212,IBM,Information Technology & AI,0.23,0.23,0.56,-0.2,0.205,0.27,Moderate
+2026-08-08,20260808_185212,ICE,Financials & Banking,0.48,0.35,0.18,0.6,0.402,0.156,Moderate
+2026-08-08,20260808_185212,IDXX,Healthcare & Biotech,0.1,0.78,0.78,-0.09,0.392,0.393,Divergent
+2026-08-08,20260808_185212,INTC,Information Technology & AI,0.2,-0.01,0.26,0.6,0.262,0.219,Moderate
+2026-08-08,20260808_185212,INTU,Information Technology & AI,0.63,0.2,0.75,-0.8,0.195,0.61,Divergent
+2026-08-08,20260808_185212,IONQ,Speculative & High-Beta,0.36,0.41,0.37,0.48,0.405,0.047,Extreme
+2026-08-08,20260808_185212,IQV,Healthcare & Biotech,0.53,-0.12,-0.06,0.0,0.088,0.259,Moderate
+2026-08-08,20260808_185212,ISRG,Healthcare & Biotech,0.62,0.52,0.3,0.03,0.368,0.227,Moderate
+2026-08-08,20260808_185212,IT,Information Technology & AI,0.27,-0.5,-0.08,0.3,-0.003,0.324,Divergent
+2026-08-08,20260808_185212,ITW,Energy & Industrials,0.32,-0.11,0.02,0.2,0.108,0.165,Moderate
+2026-08-08,20260808_185212,JCI,Energy & Industrials,0.71,-0.05,0.42,0.0,0.27,0.313,Divergent
+2026-08-08,20260808_185212,JNJ,Healthcare & Biotech,0.14,0.37,0.67,0.2,0.345,0.206,Moderate
+2026-08-08,20260808_185212,JPM,Financials & Banking,0.4,-0.09,0.14,0.35,0.2,0.194,Moderate
+2026-08-08,20260808_185212,K,Consumer Discretionary & Staples,0.59,0.36,0.04,0.5,0.372,0.209,Moderate
+2026-08-08,20260808_185212,KEY,Financials & Banking,0.28,0.49,0.33,0.0,0.275,0.177,Moderate
+2026-08-08,20260808_185212,KLAC,Information Technology & AI,0.26,0.11,0.34,0.68,0.348,0.209,Moderate
+2026-08-08,20260808_185212,KMB,Consumer Discretionary & Staples,0.47,0.64,0.44,0.18,0.432,0.165,Moderate
+2026-08-08,20260808_185212,KMI,Energy & Industrials,0.5,-0.0,0.29,0.2,0.248,0.18,Moderate
+2026-08-08,20260808_185212,KO,Consumer Discretionary & Staples,0.53,0.2,0.58,0.26,0.392,0.165,Moderate
+2026-08-08,20260808_185212,KOSS,Speculative & High-Beta,0.27,0.83,0.24,0.18,0.38,0.262,Moderate
+2026-08-08,20260808_185212,KR,Consumer Discretionary & Staples,0.46,0.64,-0.01,0.2,0.322,0.248,Moderate
+2026-08-08,20260808_185212,LCID,Speculative & High-Beta,0.61,0.37,0.39,0.26,0.408,0.127,Synchronized
+2026-08-08,20260808_185212,LIN,Energy & Industrials,0.39,0.42,0.12,0.42,0.338,0.126,Synchronized
+2026-08-08,20260808_185212,LLY,Healthcare & Biotech,0.51,-0.16,0.39,0.2,0.235,0.253,Moderate
+2026-08-08,20260808_185212,LMT,Energy & Industrials,0.78,0.33,0.44,0.71,0.565,0.186,Moderate
+2026-08-08,20260808_185212,LOW,Consumer Discretionary & Staples,0.53,0.32,0.36,-0.5,0.178,0.399,Divergent
+2026-08-08,20260808_185212,LRCX,Information Technology & AI,0.51,0.17,0.22,0.09,0.248,0.158,Moderate
+2026-08-08,20260808_185212,MA,Financials & Banking,0.38,0.72,0.48,0.0,0.395,0.259,Moderate
+2026-08-08,20260808_185212,MAR,Consumer Discretionary & Staples,0.2,0.34,0.17,0.5,0.302,0.131,Synchronized
+2026-08-08,20260808_185212,MARA,Speculative & High-Beta,0.74,0.09,0.42,0.23,0.37,0.244,Moderate
+2026-08-08,20260808_185212,MCD,Consumer Discretionary & Staples,0.65,0.31,-0.05,0.39,0.325,0.25,Moderate
+2026-08-08,20260808_185212,MCHP,Information Technology & AI,0.23,0.45,0.16,0.43,0.318,0.125,Synchronized
+2026-08-08,20260808_185212,MCK,Healthcare & Biotech,0.39,0.26,0.07,0.17,0.222,0.118,Synchronized
+2026-08-08,20260808_185212,MCO,Financials & Banking,0.44,0.36,0.8,0.0,0.4,0.284,Moderate
+2026-08-08,20260808_185212,MDLZ,Consumer Discretionary & Staples,0.23,-0.16,0.48,0.24,0.198,0.229,Moderate
+2026-08-08,20260808_185212,MDT,Healthcare & Biotech,0.19,-0.15,0.62,0.5,0.29,0.299,Moderate
+2026-08-08,20260808_185212,MET,Financials & Banking,0.2,-0.15,0.45,0.41,0.227,0.238,Moderate
+2026-08-08,20260808_185212,META,Information Technology & AI,0.36,0.18,0.23,-0.24,0.132,0.225,Moderate
+2026-08-08,20260808_185212,MMM,Energy & Industrials,0.65,-0.13,0.4,0.46,0.345,0.289,Moderate
+2026-08-08,20260808_185212,MO,Consumer Discretionary & Staples,0.47,0.44,0.64,0.0,0.387,0.236,Moderate
+2026-08-08,20260808_185212,MPC,Energy & Industrials,0.21,0.1,0.04,0.5,0.212,0.177,Moderate
+2026-08-08,20260808_185212,MPWR,Information Technology & AI,0.25,0.52,0.44,0.06,0.318,0.178,Moderate
+2026-08-08,20260808_185212,MRK,Healthcare & Biotech,0.48,0.31,0.55,0.3,0.41,0.108,Synchronized
+2026-08-08,20260808_185212,MS,Financials & Banking,0.71,0.01,0.17,0.2,0.272,0.263,Moderate
+2026-08-08,20260808_185212,MSFT,Information Technology & AI,0.43,0.27,0.3,0.3,0.325,0.062,Extreme
+2026-08-08,20260808_185212,MSTR,Speculative & High-Beta,0.76,0.24,-0.01,0.33,0.33,0.278,Moderate
+2026-08-08,20260808_185212,MTD,Healthcare & Biotech,0.26,-0.3,0.12,0.0,0.02,0.206,Moderate
+2026-08-08,20260808_185212,MU,Information Technology & AI,0.11,-0.46,0.05,0.41,0.027,0.313,Divergent
+2026-08-08,20260808_185212,NKE,Consumer Discretionary & Staples,0.35,0.31,0.24,0.49,0.348,0.091,Extreme
+2026-08-08,20260808_185212,NOC,Energy & Industrials,0.35,0.05,0.77,0.0,0.292,0.306,Divergent
+2026-08-08,20260808_185212,NOW,Information Technology & AI,0.33,0.36,0.26,0.23,0.295,0.052,Extreme
+2026-08-08,20260808_185212,NTRS,Financials & Banking,0.44,0.28,0.24,-0.5,0.115,0.363,Divergent
+2026-08-08,20260808_185212,NVDA,Information Technology & AI,0.52,0.8,-0.53,0.18,0.242,0.497,Divergent
+2026-08-08,20260808_185212,NXPI,Information Technology & AI,0.56,0.23,0.35,0.2,0.335,0.142,Synchronized
+2026-08-08,20260808_185212,ON,Information Technology & AI,0.37,0.63,0.31,0.0,0.328,0.224,Moderate
+2026-08-08,20260808_185212,ORCL,Information Technology & AI,0.3,0.66,-0.08,0.44,0.33,0.269,Moderate
+2026-08-08,20260808_185212,ORLY,Consumer Discretionary & Staples,0.7,-0.31,0.39,0.0,0.195,0.383,Divergent
+2026-08-08,20260808_185212,OXY,Energy & Industrials,0.46,-0.08,0.72,0.56,0.415,0.3,Moderate
+2026-08-08,20260808_185212,PANW,Information Technology & AI,0.51,0.76,0.45,0.63,0.588,0.119,Synchronized
+2026-08-08,20260808_185212,PEP,Consumer Discretionary & Staples,0.41,0.07,-0.17,0.35,0.165,0.232,Moderate
+2026-08-08,20260808_185212,PFE,Healthcare & Biotech,0.32,0.44,0.01,0.29,0.265,0.158,Moderate
+2026-08-08,20260808_185212,PG,Consumer Discretionary & Staples,0.56,0.46,0.26,0.3,0.395,0.121,Synchronized
+2026-08-08,20260808_185212,PH,Energy & Industrials,0.29,0.04,0.19,0.55,0.268,0.186,Moderate
+2026-08-08,20260808_185212,PLTR,Speculative & High-Beta,0.17,0.32,0.2,-0.3,0.097,0.236,Moderate
+2026-08-08,20260808_185212,PM,Consumer Discretionary & Staples,0.2,0.41,0.44,0.2,0.312,0.113,Synchronized
+2026-08-08,20260808_185212,PNC,Financials & Banking,0.63,0.11,-0.29,0.2,0.162,0.327,Divergent
+2026-08-08,20260808_185212,PRU,Financials & Banking,0.72,0.03,0.42,0.36,0.382,0.245,Moderate
+2026-08-08,20260808_185212,PSX,Energy & Industrials,0.29,0.34,0.38,-0.2,0.202,0.235,Moderate
+2026-08-08,20260808_185212,PYPL,Financials & Banking,0.5,0.29,-0.08,0.2,0.228,0.208,Moderate
+2026-08-08,20260808_185212,QCOM,Information Technology & AI,0.53,-0.04,0.32,0.47,0.32,0.221,Moderate
+2026-08-08,20260808_185212,RBLX,Speculative & High-Beta,0.78,0.25,0.3,0.33,0.415,0.213,Moderate
+2026-08-08,20260808_185212,REGN,Healthcare & Biotech,0.37,-0.09,0.4,0.37,0.262,0.204,Moderate
+2026-08-08,20260808_185212,RF,Financials & Banking,0.2,0.47,0.65,0.5,0.455,0.162,Moderate
+2026-08-08,20260808_185212,RIOT,Speculative & High-Beta,0.51,0.48,0.73,0.12,0.46,0.219,Moderate
+2026-08-08,20260808_185212,RIVN,Speculative & High-Beta,0.51,0.35,0.43,0.8,0.522,0.17,Moderate
+2026-08-08,20260808_185212,RMD,Healthcare & Biotech,0.67,0.21,0.25,-0.2,0.232,0.308,Divergent
+2026-08-08,20260808_185212,ROKU,Speculative & High-Beta,0.27,0.52,0.31,0.4,0.375,0.096,Extreme
+2026-08-08,20260808_185212,ROSS,Consumer Discretionary & Staples,0.16,0.44,-0.24,0.08,0.11,0.242,Moderate
+2026-08-08,20260808_185212,RSG,Energy & Industrials,0.23,0.59,0.51,0.25,0.395,0.158,Moderate
+2026-08-08,20260808_185212,SBUX,Consumer Discretionary & Staples,-0.01,0.46,0.56,0.22,0.308,0.221,Moderate
+2026-08-08,20260808_185212,SCHW,Financials & Banking,0.36,0.61,0.05,0.03,0.262,0.24,Moderate
+2026-08-08,20260808_185212,SHW,Energy & Industrials,0.61,-0.12,-0.17,0.2,0.13,0.311,Divergent
+2026-08-08,20260808_185212,SLB,Energy & Industrials,0.35,0.8,0.93,0.2,0.57,0.303,Divergent
+2026-08-08,20260808_185212,SMCI,Information Technology & AI,0.67,0.57,0.18,0.0,0.355,0.275,Moderate
+2026-08-08,20260808_185212,SNPS,Information Technology & AI,0.25,0.55,0.17,0.2,0.293,0.151,Moderate
+2026-08-08,20260808_185212,SOFI,Speculative & High-Beta,0.51,0.2,0.2,-0.14,0.192,0.23,Moderate
+2026-08-08,20260808_185212,SPGI,Financials & Banking,0.71,0.54,0.48,0.17,0.475,0.195,Moderate
+2026-08-08,20260808_185212,STT,Financials & Banking,0.43,0.71,0.7,0.0,0.46,0.288,Moderate
+2026-08-08,20260808_185212,STX,Information Technology & AI,0.36,0.23,0.22,-0.5,0.077,0.338,Divergent
+2026-08-08,20260808_185212,SYK,Healthcare & Biotech,0.58,0.18,0.11,0.33,0.3,0.18,Moderate
+2026-08-08,20260808_185212,TEL,Information Technology & AI,0.45,0.41,0.78,0.09,0.433,0.244,Moderate
+2026-08-08,20260808_185212,TFC,Financials & Banking,0.33,0.34,-0.04,0.06,0.172,0.166,Moderate
+2026-08-08,20260808_185212,TGT,Consumer Discretionary & Staples,0.18,0.11,0.19,0.23,0.178,0.043,Synchronized
+2026-08-08,20260808_185212,TJX,Consumer Discretionary & Staples,0.35,-0.11,-0.01,0.2,0.108,0.179,Moderate
+2026-08-08,20260808_185212,TMO,Healthcare & Biotech,0.85,0.45,0.02,-0.05,0.318,0.362,Divergent
+2026-08-08,20260808_185212,TRV,Financials & Banking,0.54,0.06,0.47,0.0,0.268,0.24,Moderate
+2026-08-08,20260808_185212,TSLA,Consumer Discretionary & Staples,0.33,0.31,0.34,0.27,0.312,0.027,Extreme
+2026-08-08,20260808_185212,TXN,Information Technology & AI,0.24,0.33,0.29,0.22,0.27,0.043,Extreme
+2026-08-08,20260808_185212,UNH,Healthcare & Biotech,0.55,0.34,0.09,0.15,0.283,0.18,Moderate
+2026-08-08,20260808_185212,UNP,Energy & Industrials,0.64,0.59,-0.16,0.2,0.318,0.324,Divergent
+2026-08-08,20260808_185212,UPS,Energy & Industrials,0.2,-0.04,0.49,0.23,0.22,0.188,Moderate
+2026-08-08,20260808_185212,UPST,Speculative & High-Beta,0.15,0.26,0.54,0.0,0.238,0.198,Moderate
+2026-08-08,20260808_185212,USB,Financials & Banking,0.35,0.09,0.06,0.0,0.125,0.134,Synchronized
+2026-08-08,20260808_185212,V,Financials & Banking,0.39,0.11,0.26,0.5,0.315,0.146,Synchronized
+2026-08-08,20260808_185212,VLO,Energy & Industrials,0.48,-0.02,0.5,0.0,0.24,0.25,Moderate
+2026-08-08,20260808_185212,VRTX,Healthcare & Biotech,0.41,0.19,-0.12,0.34,0.205,0.204,Moderate
+2026-08-08,20260808_185212,WDC,Information Technology & AI,0.52,0.1,0.35,0.2,0.292,0.159,Moderate
+2026-08-08,20260808_185212,WFC,Financials & Banking,0.53,0.48,-0.2,0.62,0.358,0.326,Divergent
+2026-08-08,20260808_185212,WM,Energy & Industrials,0.49,0.46,0.26,0.0,0.302,0.196,Moderate
+2026-08-08,20260808_185212,WMT,Consumer Discretionary & Staples,0.49,0.23,0.36,0.3,0.345,0.096,Extreme
+2026-08-08,20260808_185212,WST,Healthcare & Biotech,0.44,0.25,0.54,0.2,0.358,0.138,Synchronized
+2026-08-08,20260808_185212,XOM,Energy & Industrials,0.27,0.44,0.23,0.31,0.312,0.079,Extreme
+2026-08-08,20260808_185212,YUM,Consumer Discretionary & Staples,0.6,0.09,0.19,-0.2,0.17,0.287,Moderate
+2026-08-08,20260808_185212,ZTS,Healthcare & Biotech,0.19,0.42,0.47,0.0,0.27,0.188,Moderate
+2026-08-09,20260809_084902,A,Healthcare & Biotech,0.45,0.47,0.0,0.5,0.355,0.206,Moderate
+2026-08-09,20260809_084902,AAPL,Information Technology & AI,0.57,0.06,0.15,0.2,0.245,0.194,Moderate
+2026-08-09,20260809_084902,ABBV,Healthcare & Biotech,0.71,0.51,0.15,0.56,0.482,0.206,Moderate
+2026-08-09,20260809_084902,ABNB,Consumer Discretionary & Staples,0.43,0.46,0.15,0.25,0.322,0.128,Synchronized
+2026-08-09,20260809_084902,ABT,Healthcare & Biotech,0.58,0.48,0.16,0.2,0.355,0.179,Moderate
+2026-08-09,20260809_084902,ACN,Information Technology & AI,0.33,0.34,0.167,0.32,0.289,0.071,Extreme
+2026-08-09,20260809_084902,ADBE,Information Technology & AI,0.87,0.5,0.16,0.0,0.382,0.334,Divergent
+2026-08-09,20260809_084902,AIG,Financials & Banking,0.61,0.16,0.16,0.64,0.392,0.233,Moderate
+2026-08-09,20260809_084902,AMAT,Information Technology & AI,0.16,0.48,0.16,0.0,0.2,0.174,Moderate
+2026-08-09,20260809_084902,AMC,Speculative & High-Beta,0.36,0.34,0.16,-0.8,0.015,0.477,Divergent
+2026-08-09,20260809_084902,AMD,Information Technology & AI,0.25,0.36,0.15,-0.2,0.14,0.21,Moderate
+2026-08-09,20260809_084902,AMGN,Healthcare & Biotech,0.18,0.38,0.16,-0.18,0.135,0.201,Moderate
+2026-08-09,20260809_084902,AMP,Financials & Banking,0.6,0.15,0.16,0.43,0.335,0.19,Moderate
+2026-08-09,20260809_084902,AMZN,Information Technology & AI,0.75,0.3,0.15,0.18,0.345,0.24,Moderate
+2026-08-09,20260809_084902,ANET,Information Technology & AI,0.53,0.41,0.15,0.23,0.33,0.149,Synchronized
+2026-08-09,20260809_084902,APD,Energy & Industrials,0.8,-0.03,0.15,0.2,0.28,0.312,Divergent
+2026-08-09,20260809_084902,ARM,Information Technology & AI,0.47,0.37,0.16,0.2,0.3,0.126,Synchronized
+2026-08-09,20260809_084902,AVGO,Information Technology & AI,0.19,-0.38,0.15,0.32,0.07,0.267,Moderate
+2026-08-09,20260809_084902,AXP,Financials & Banking,0.26,0.35,0.16,-0.2,0.143,0.209,Moderate
+2026-08-09,20260809_084902,AZO,Consumer Discretionary & Staples,0.41,0.29,0.15,0.2,0.262,0.099,Extreme
+2026-08-09,20260809_084902,BA,Energy & Industrials,0.36,0.23,0.16,0.2,0.238,0.075,Synchronized
+2026-08-09,20260809_084902,BAC,Financials & Banking,0.91,0.44,0.15,-0.2,0.325,0.407,Divergent
+2026-08-09,20260809_084902,BB,Speculative & High-Beta,0.56,0.19,0.167,0.0,0.229,0.205,Moderate
+2026-08-09,20260809_084902,BBBY,Speculative & High-Beta,0.46,0.47,0.16,0.0,0.272,0.201,Moderate
+2026-08-09,20260809_084902,BBY,Consumer Discretionary & Staples,0.72,0.2,0.16,0.02,0.275,0.265,Moderate
+2026-08-09,20260809_084902,BDX,Healthcare & Biotech,0.64,0.13,0.15,-0.2,0.18,0.3,Moderate
+2026-08-09,20260809_084902,BK,Financials & Banking,0.3,0.24,0.167,0.0,0.177,0.112,Synchronized
+2026-08-09,20260809_084902,BKNG,Consumer Discretionary & Staples,0.57,0.26,0.16,0.0,0.248,0.208,Moderate
+2026-08-09,20260809_084902,BLK,Financials & Banking,0.44,0.04,0.167,0.78,0.357,0.284,Moderate
+2026-08-09,20260809_084902,BMY,Healthcare & Biotech,0.65,0.42,0.16,0.0,0.308,0.248,Moderate
+2026-08-09,20260809_084902,BSX,Healthcare & Biotech,0.31,0.39,0.15,-0.2,0.162,0.226,Moderate
+2026-08-09,20260809_084902,C,Financials & Banking,0.39,-0.07,0.05,0.0,0.092,0.177,Moderate
+2026-08-09,20260809_084902,CARR,Energy & Industrials,0.1,-0.23,0.15,0.2,0.055,0.168,Moderate
+2026-08-09,20260809_084902,CAT,Energy & Industrials,0.28,0.76,0.167,0.14,0.337,0.25,Moderate
+2026-08-09,20260809_084902,CB,Financials & Banking,0.57,0.03,0.167,0.5,0.317,0.225,Moderate
+2026-08-09,20260809_084902,CBOE,Financials & Banking,0.38,0.26,0.16,0.0,0.2,0.139,Synchronized
+2026-08-09,20260809_084902,CDNS,Information Technology & AI,0.54,0.61,0.15,0.0,0.325,0.257,Moderate
+2026-08-09,20260809_084902,CI,Healthcare & Biotech,0.7,0.46,0.16,0.5,0.455,0.193,Moderate
+2026-08-09,20260809_084902,CL,Consumer Discretionary & Staples,0.47,0.58,0.167,0.5,0.429,0.157,Moderate
+2026-08-09,20260809_084902,CME,Financials & Banking,0.26,0.47,0.16,0.2,0.272,0.119,Synchronized
+2026-08-09,20260809_084902,CMG,Consumer Discretionary & Staples,0.38,0.63,0.16,0.46,0.408,0.169,Moderate
+2026-08-09,20260809_084902,COF,Financials & Banking,0.01,0.36,0.167,0.52,0.264,0.193,Moderate
+2026-08-09,20260809_084902,COIN,Speculative & High-Beta,0.4,0.08,0.167,0.26,0.227,0.119,Synchronized
+2026-08-09,20260809_084902,COP,Energy & Industrials,0.35,0.67,0.0,0.13,0.288,0.254,Moderate
+2026-08-09,20260809_084902,COR,Healthcare & Biotech,0.6,0.12,0.167,0.2,0.272,0.192,Moderate
+2026-08-09,20260809_084902,COST,Consumer Discretionary & Staples,0.38,0.52,0.16,0.56,0.405,0.156,Moderate
+2026-08-09,20260809_084902,CRM,Information Technology & AI,0.21,0.47,0.15,0.7,0.382,0.219,Moderate
+2026-08-09,20260809_084902,CSCO,Information Technology & AI,0.51,0.25,0.15,0.17,0.27,0.144,Synchronized
+2026-08-09,20260809_084902,CVNA,Speculative & High-Beta,0.29,0.64,0.15,0.05,0.282,0.223,Moderate
+2026-08-09,20260809_084902,CVS,Healthcare & Biotech,0.31,0.0,0.15,0.2,0.165,0.111,Synchronized
+2026-08-09,20260809_084902,CVX,Energy & Industrials,0.55,0.56,0.16,0.25,0.38,0.178,Moderate
+2026-08-09,20260809_084902,DE,Energy & Industrials,0.34,0.22,0.167,0.2,0.232,0.065,Synchronized
+2026-08-09,20260809_084902,DELL,Information Technology & AI,0.4,-0.06,0.15,-0.2,0.072,0.226,Moderate
+2026-08-09,20260809_084902,DFS,Financials & Banking,0.5,0.2,0.16,0.47,0.332,0.154,Moderate
+2026-08-09,20260809_084902,DG,Consumer Discretionary & Staples,0.58,0.34,0.167,0.0,0.272,0.215,Moderate
+2026-08-09,20260809_084902,DHR,Healthcare & Biotech,0.52,0.04,0.16,0.76,0.37,0.286,Moderate
+2026-08-09,20260809_084902,DKNG,Speculative & High-Beta,0.44,0.35,0.15,0.47,0.353,0.125,Synchronized
+2026-08-09,20260809_084902,DLTR,Consumer Discretionary & Staples,0.46,0.25,0.15,0.2,0.265,0.118,Synchronized
+2026-08-09,20260809_084902,DXCM,Healthcare & Biotech,0.23,0.42,0.15,0.0,0.2,0.151,Moderate
+2026-08-09,20260809_084902,ECL,Energy & Industrials,0.08,0.01,0.167,0.2,0.114,0.074,Synchronized
+2026-08-09,20260809_084902,EL,Consumer Discretionary & Staples,0.54,-0.09,0.167,0.0,0.154,0.241,Moderate
+2026-08-09,20260809_084902,ELV,Healthcare & Biotech,0.12,0.19,0.15,0.0,0.115,0.071,Synchronized
+2026-08-09,20260809_084902,EMR,Energy & Industrials,0.28,-0.04,0.167,0.29,0.174,0.133,Synchronized
+2026-08-09,20260809_084902,EOG,Energy & Industrials,0.5,0.1,0.167,0.25,0.254,0.152,Moderate
+2026-08-09,20260809_084902,ETN,Energy & Industrials,0.44,0.59,0.15,-0.04,0.285,0.245,Moderate
+2026-08-09,20260809_084902,EW,Healthcare & Biotech,0.24,0.45,0.15,0.0,0.21,0.163,Moderate
+2026-08-09,20260809_084902,FDX,Energy & Industrials,0.28,0.52,0.15,0.44,0.348,0.143,Synchronized
+2026-08-09,20260809_084902,FITB,Financials & Banking,0.35,0.31,0.15,0.35,0.29,0.082,Extreme
+2026-08-09,20260809_084902,FTNT,Information Technology & AI,0.54,0.37,0.15,0.0,0.265,0.206,Moderate
+2026-08-09,20260809_084902,GD,Energy & Industrials,0.35,-0.05,0.167,0.5,0.242,0.206,Moderate
+2026-08-09,20260809_084902,GE,Energy & Industrials,0.48,0.16,0.16,0.17,0.243,0.137,Synchronized
+2026-08-09,20260809_084902,GILD,Healthcare & Biotech,0.56,-0.03,0.16,0.25,0.235,0.213,Moderate
+2026-08-09,20260809_084902,GIS,Consumer Discretionary & Staples,0.56,0.17,0.16,0.42,0.328,0.17,Moderate
+2026-08-09,20260809_084902,GME,Speculative & High-Beta,0.31,0.77,-0.25,-0.04,0.198,0.386,Divergent
+2026-08-09,20260809_084902,GOOGL,Information Technology & AI,0.55,0.17,0.15,0.09,0.24,0.181,Moderate
+2026-08-09,20260809_084902,GS,Financials & Banking,0.17,0.16,0.16,-0.2,0.072,0.157,Moderate
+2026-08-09,20260809_084902,HCA,Healthcare & Biotech,0.38,0.02,0.15,0.28,0.208,0.136,Synchronized
+2026-08-09,20260809_084902,HD,Consumer Discretionary & Staples,0.7,0.72,0.167,0.2,0.447,0.264,Moderate
+2026-08-09,20260809_084902,HES,Energy & Industrials,0.38,0.53,0.15,0.24,0.325,0.144,Synchronized
+2026-08-09,20260809_084902,HIG,Financials & Banking,0.38,0.04,0.15,0.2,0.192,0.123,Synchronized
+2026-08-09,20260809_084902,HLT,Consumer Discretionary & Staples,0.24,0.06,0.167,0.12,0.147,0.066,Synchronized
+2026-08-09,20260809_084902,HON,Energy & Industrials,0.68,0.88,0.16,0.25,0.492,0.298,Moderate
+2026-08-09,20260809_084902,HOOD,Speculative & High-Beta,0.42,0.14,0.15,0.1,0.202,0.127,Synchronized
+2026-08-09,20260809_084902,HPQ,Information Technology & AI,0.6,0.26,0.16,0.68,0.425,0.22,Moderate
+2026-08-09,20260809_084902,HSY,Consumer Discretionary & Staples,0.28,0.27,0.16,0.21,0.23,0.048,Synchronized
+2026-08-09,20260809_084902,HUM,Healthcare & Biotech,0.5,0.14,0.167,0.08,0.222,0.164,Moderate
+2026-08-09,20260809_084902,IBM,Information Technology & AI,0.6,0.12,0.15,-0.2,0.167,0.285,Moderate
+2026-08-09,20260809_084902,ICE,Financials & Banking,0.02,0.13,0.167,0.46,0.194,0.163,Moderate
+2026-08-09,20260809_084902,IDXX,Healthcare & Biotech,0.29,0.5,0.16,0.56,0.378,0.161,Moderate
+2026-08-09,20260809_084902,INTC,Information Technology & AI,0.77,0.11,0.16,0.18,0.305,0.27,Moderate
+2026-08-09,20260809_084902,INTU,Information Technology & AI,0.32,-0.0,0.16,-0.8,-0.08,0.431,Divergent
+2026-08-09,20260809_084902,IONQ,Speculative & High-Beta,0.38,0.24,0.16,0.53,0.328,0.141,Synchronized
+2026-08-09,20260809_084902,IQV,Healthcare & Biotech,0.32,-0.05,0.167,0.0,0.109,0.146,Synchronized
+2026-08-09,20260809_084902,ISRG,Healthcare & Biotech,0.29,0.63,0.15,0.0,0.267,0.233,Moderate
+2026-08-09,20260809_084902,IT,Information Technology & AI,0.38,-0.5,0.15,0.0,0.008,0.323,Divergent
+2026-08-09,20260809_084902,ITW,Energy & Industrials,0.63,0.03,0.15,0.2,0.252,0.227,Moderate
+2026-08-09,20260809_084902,JCI,Energy & Industrials,0.54,-0.03,0.15,0.0,0.165,0.227,Moderate
+2026-08-09,20260809_084902,JNJ,Healthcare & Biotech,0.09,0.24,0.16,0.2,0.172,0.055,Synchronized
+2026-08-09,20260809_084902,JPM,Financials & Banking,0.68,0.54,0.16,1.0,0.595,0.301,Divergent
+2026-08-09,20260809_084902,K,Consumer Discretionary & Staples,0.24,0.62,0.05,0.5,0.353,0.222,Moderate
+2026-08-09,20260809_084902,KEY,Financials & Banking,0.14,0.28,0.167,0.0,0.147,0.1,Synchronized
+2026-08-09,20260809_084902,KLAC,Information Technology & AI,0.39,-0.02,0.15,0.54,0.265,0.215,Moderate
+2026-08-09,20260809_084902,KMB,Consumer Discretionary & Staples,0.32,0.49,0.16,0.21,0.295,0.127,Synchronized
+2026-08-09,20260809_084902,KMI,Energy & Industrials,0.3,0.55,0.15,0.2,0.3,0.154,Moderate
+2026-08-09,20260809_084902,KO,Consumer Discretionary & Staples,0.65,0.02,0.16,0.09,0.23,0.247,Moderate
+2026-08-09,20260809_084902,KOSS,Speculative & High-Beta,0.34,-0.09,0.167,0.6,0.254,0.252,Moderate
+2026-08-09,20260809_084902,KR,Consumer Discretionary & Staples,0.28,0.3,0.16,0.2,0.235,0.057,Synchronized
+2026-08-09,20260809_084902,LCID,Speculative & High-Beta,0.16,0.09,0.167,0.36,0.194,0.1,Synchronized
+2026-08-09,20260809_084902,LIN,Energy & Industrials,0.54,0.49,0.167,0.33,0.382,0.146,Synchronized
+2026-08-09,20260809_084902,LLY,Healthcare & Biotech,0.32,0.55,0.16,0.2,0.308,0.152,Moderate
+2026-08-09,20260809_084902,LMT,Energy & Industrials,0.25,0.36,0.16,0.16,0.232,0.082,Synchronized
+2026-08-09,20260809_084902,LOW,Consumer Discretionary & Staples,0.25,0.52,0.167,-0.5,0.109,0.375,Divergent
+2026-08-09,20260809_084902,LRCX,Information Technology & AI,0.45,0.26,0.16,0.11,0.245,0.13,Synchronized
+2026-08-09,20260809_084902,MA,Financials & Banking,0.28,0.43,0.167,0.0,0.219,0.157,Moderate
+2026-08-09,20260809_084902,MAR,Consumer Discretionary & Staples,0.41,0.22,0.167,0.5,0.324,0.136,Synchronized
+2026-08-09,20260809_084902,MARA,Speculative & High-Beta,0.16,-0.25,0.167,-0.02,0.014,0.17,Moderate
+2026-08-09,20260809_084902,MCD,Consumer Discretionary & Staples,0.26,0.19,0.16,0.39,0.25,0.089,Synchronized
+2026-08-09,20260809_084902,MCHP,Information Technology & AI,0.6,0.58,0.16,0.15,0.372,0.218,Moderate
+2026-08-09,20260809_084902,MCK,Healthcare & Biotech,-0.14,0.06,0.16,0.45,0.132,0.213,Moderate
+2026-08-09,20260809_084902,MCO,Financials & Banking,0.35,0.63,0.15,0.2,0.332,0.187,Moderate
+2026-08-09,20260809_084902,MDLZ,Consumer Discretionary & Staples,0.05,0.74,0.16,0.41,0.34,0.265,Moderate
+2026-08-09,20260809_084902,MDT,Healthcare & Biotech,0.19,0.6,0.167,0.5,0.364,0.189,Moderate
+2026-08-09,20260809_084902,MET,Financials & Banking,0.65,0.02,0.16,0.79,0.405,0.323,Divergent
+2026-08-09,20260809_084902,META,Information Technology & AI,0.68,0.19,0.15,0.62,0.41,0.241,Moderate
+2026-08-09,20260809_084902,MMM,Energy & Industrials,0.46,0.37,0.16,-0.17,0.205,0.242,Moderate
+2026-08-09,20260809_084902,MO,Consumer Discretionary & Staples,0.47,0.57,0.167,0.0,0.302,0.229,Moderate
+2026-08-09,20260809_084902,MPC,Energy & Industrials,0.35,0.08,0.16,0.5,0.272,0.164,Moderate
+2026-08-09,20260809_084902,MPWR,Information Technology & AI,0.4,-0.31,0.15,0.13,0.092,0.256,Moderate
+2026-08-09,20260809_084902,MRK,Healthcare & Biotech,0.49,-0.02,0.16,0.3,0.232,0.187,Moderate
+2026-08-09,20260809_084902,MS,Financials & Banking,0.23,0.47,0.16,0.2,0.265,0.121,Synchronized
+2026-08-09,20260809_084902,MSFT,Information Technology & AI,0.44,0.22,0.15,0.3,0.278,0.108,Synchronized
+2026-08-09,20260809_084902,MSTR,Speculative & High-Beta,0.45,0.3,0.16,0.16,0.268,0.12,Synchronized
+2026-08-09,20260809_084902,MTD,Healthcare & Biotech,0.79,0.24,0.167,0.0,0.299,0.296,Moderate
+2026-08-09,20260809_084902,MU,Information Technology & AI,0.59,0.75,0.167,0.12,0.407,0.27,Moderate
+2026-08-09,20260809_084902,NKE,Consumer Discretionary & Staples,0.39,0.51,0.15,0.83,0.47,0.245,Moderate
+2026-08-09,20260809_084902,NOC,Energy & Industrials,0.1,0.34,0.167,0.2,0.202,0.088,Synchronized
+2026-08-09,20260809_084902,NOW,Information Technology & AI,0.35,0.62,0.16,0.68,0.452,0.21,Moderate
+2026-08-09,20260809_084902,NTRS,Financials & Banking,0.38,0.18,0.15,-0.5,0.053,0.331,Divergent
+2026-08-09,20260809_084902,NVDA,Information Technology & AI,0.82,0.8,0.15,0.22,0.498,0.314,Divergent
+2026-08-09,20260809_084902,NXPI,Information Technology & AI,0.45,-0.35,0.16,0.0,0.065,0.289,Moderate
+2026-08-09,20260809_084902,ON,Information Technology & AI,0.32,0.03,0.167,0.0,0.129,0.127,Synchronized
+2026-08-09,20260809_084902,ORCL,Information Technology & AI,0.23,0.21,0.15,0.18,0.192,0.03,Synchronized
+2026-08-09,20260809_084902,ORLY,Consumer Discretionary & Staples,0.68,0.79,0.16,-0.5,0.283,0.511,Divergent
+2026-08-09,20260809_084902,OXY,Energy & Industrials,0.49,0.3,0.167,0.4,0.339,0.12,Synchronized
+2026-08-09,20260809_084902,PANW,Information Technology & AI,0.53,0.47,0.16,0.47,0.408,0.145,Synchronized
+2026-08-09,20260809_084902,PEP,Consumer Discretionary & Staples,0.49,0.46,0.167,0.05,0.292,0.188,Moderate
+2026-08-09,20260809_084902,PFE,Healthcare & Biotech,0.34,0.59,0.16,0.3,0.348,0.155,Moderate
+2026-08-09,20260809_084902,PG,Consumer Discretionary & Staples,0.18,0.58,0.15,0.3,0.302,0.17,Moderate
+2026-08-09,20260809_084902,PH,Energy & Industrials,0.47,-0.1,0.16,0.23,0.19,0.203,Moderate
+2026-08-09,20260809_084902,PLTR,Speculative & High-Beta,0.64,0.66,0.15,0.84,0.572,0.256,Moderate
+2026-08-09,20260809_084902,PM,Consumer Discretionary & Staples,0.47,0.23,0.167,0.2,0.267,0.119,Synchronized
+2026-08-09,20260809_084902,PNC,Financials & Banking,0.49,0.29,0.15,0.2,0.283,0.13,Synchronized
+2026-08-09,20260809_084902,PRU,Financials & Banking,0.37,0.56,0.15,0.09,0.293,0.186,Moderate
+2026-08-09,20260809_084902,PSX,Energy & Industrials,0.11,0.55,0.15,-0.2,0.153,0.266,Moderate
+2026-08-09,20260809_084902,PYPL,Financials & Banking,0.47,0.46,0.15,0.28,0.34,0.133,Synchronized
+2026-08-09,20260809_084902,QCOM,Information Technology & AI,0.52,0.63,0.15,0.32,0.405,0.184,Moderate
+2026-08-09,20260809_084902,RBLX,Speculative & High-Beta,0.38,0.36,0.15,0.44,0.332,0.109,Synchronized
+2026-08-09,20260809_084902,REGN,Healthcare & Biotech,0.36,0.54,0.16,0.59,0.412,0.169,Moderate
+2026-08-09,20260809_084902,RF,Financials & Banking,0.59,0.14,0.15,0.5,0.345,0.203,Moderate
+2026-08-09,20260809_084902,RIOT,Speculative & High-Beta,0.14,0.35,0.167,0.09,0.187,0.098,Synchronized
+2026-08-09,20260809_084902,RIVN,Speculative & High-Beta,0.12,0.69,0.16,0.41,0.345,0.228,Moderate
+2026-08-09,20260809_084902,RMD,Healthcare & Biotech,0.27,-0.08,0.16,-0.2,0.037,0.187,Moderate
+2026-08-09,20260809_084902,ROKU,Speculative & High-Beta,0.31,0.23,0.16,0.21,0.228,0.054,Synchronized
+2026-08-09,20260809_084902,ROSS,Consumer Discretionary & Staples,0.28,0.42,0.15,0.3,0.288,0.096,Extreme
+2026-08-09,20260809_084902,RSG,Energy & Industrials,0.78,0.67,0.15,0.13,0.432,0.295,Moderate
+2026-08-09,20260809_084902,SBUX,Consumer Discretionary & Staples,0.77,0.56,0.15,0.5,0.495,0.223,Moderate
+2026-08-09,20260809_084902,SCHW,Financials & Banking,0.69,0.69,0.16,-0.07,0.367,0.333,Divergent
+2026-08-09,20260809_084902,SHW,Energy & Industrials,0.52,0.37,0.15,0.2,0.31,0.146,Synchronized
+2026-08-09,20260809_084902,SLB,Energy & Industrials,0.57,0.41,0.15,0.2,0.332,0.168,Moderate
+2026-08-09,20260809_084902,SMCI,Information Technology & AI,-0.16,0.21,0.15,0.0,0.05,0.143,Synchronized
+2026-08-09,20260809_084902,SNPS,Information Technology & AI,0.57,0.31,0.15,0.2,0.307,0.162,Moderate
+2026-08-09,20260809_084902,SOFI,Speculative & High-Beta,0.03,0.06,0.16,0.01,0.065,0.058,Synchronized
+2026-08-09,20260809_084902,SPGI,Financials & Banking,0.42,0.29,0.15,0.32,0.295,0.097,Extreme
+2026-08-09,20260809_084902,STT,Financials & Banking,0.6,0.01,0.16,0.0,0.192,0.244,Moderate
+2026-08-09,20260809_084902,STX,Information Technology & AI,0.65,0.49,0.16,-0.5,0.2,0.441,Divergent
+2026-08-09,20260809_084902,SYK,Healthcare & Biotech,0.27,0.34,0.167,0.46,0.309,0.107,Synchronized
+2026-08-09,20260809_084902,TEL,Information Technology & AI,0.56,0.3,0.167,0.35,0.344,0.141,Synchronized
+2026-08-09,20260809_084902,TFC,Financials & Banking,0.28,0.35,0.167,0.44,0.309,0.1,Synchronized
+2026-08-09,20260809_084902,TGT,Consumer Discretionary & Staples,0.44,0.37,0.167,-0.2,0.194,0.249,Moderate
+2026-08-09,20260809_084902,TJX,Consumer Discretionary & Staples,0.36,0.1,0.16,-0.2,0.105,0.201,Moderate
+2026-08-09,20260809_084902,TMO,Healthcare & Biotech,0.32,0.51,0.167,-0.1,0.224,0.223,Moderate
+2026-08-09,20260809_084902,TRV,Financials & Banking,0.16,0.41,0.16,0.0,0.182,0.147,Synchronized
+2026-08-09,20260809_084902,TSLA,Consumer Discretionary & Staples,0.19,0.07,0.123,0.26,0.161,0.071,Synchronized
+2026-08-09,20260809_084902,TXN,Information Technology & AI,0.18,0.57,0.16,0.34,0.312,0.164,Moderate
+2026-08-09,20260809_084902,UNH,Healthcare & Biotech,0.5,0.56,0.16,-0.08,0.285,0.26,Moderate
+2026-08-09,20260809_084902,UNP,Energy & Industrials,0.67,0.4,0.16,0.2,0.358,0.202,Moderate
+2026-08-09,20260809_084902,UPS,Energy & Industrials,0.3,0.2,0.16,-0.2,0.115,0.189,Moderate
+2026-08-09,20260809_084902,UPST,Speculative & High-Beta,0.73,0.34,0.16,0.0,0.308,0.272,Moderate
+2026-08-09,20260809_084902,USB,Financials & Banking,0.21,-0.05,0.16,0.0,0.08,0.108,Synchronized
+2026-08-09,20260809_084902,V,Financials & Banking,0.36,0.64,0.167,0.5,0.417,0.175,Moderate
+2026-08-09,20260809_084902,VLO,Energy & Industrials,0.69,0.42,0.15,0.0,0.315,0.264,Moderate
+2026-08-09,20260809_084902,VRTX,Healthcare & Biotech,0.44,-0.03,0.15,0.45,0.252,0.203,Moderate
+2026-08-09,20260809_084902,WDC,Information Technology & AI,0.47,0.38,0.15,0.2,0.3,0.13,Synchronized
+2026-08-09,20260809_084902,WFC,Financials & Banking,0.51,0.7,0.16,0.29,0.415,0.207,Moderate
+2026-08-09,20260809_084902,WM,Energy & Industrials,0.48,-0.08,0.167,0.0,0.142,0.215,Moderate
+2026-08-09,20260809_084902,WMT,Consumer Discretionary & Staples,0.33,0.44,0.16,0.8,0.432,0.234,Moderate
+2026-08-09,20260809_084902,WST,Healthcare & Biotech,0.62,0.46,0.167,0.2,0.362,0.187,Moderate
+2026-08-09,20260809_084902,XOM,Energy & Industrials,0.25,0.41,0.16,0.77,0.397,0.233,Moderate
+2026-08-09,20260809_084902,YUM,Consumer Discretionary & Staples,0.35,0.64,0.16,-0.2,0.238,0.305,Divergent
+2026-08-09,20260809_084902,ZTS,Healthcare & Biotech,0.49,0.19,0.15,0.0,0.208,0.178,Moderate
+2026-08-10,20260810_081226,A,Healthcare & Biotech,0.26,-0.09,-0.29,0.5,0.095,0.306,Divergent
+2026-08-10,20260810_081226,AAPL,Information Technology & AI,0.59,0.45,0.19,0.1,0.332,0.197,Moderate
+2026-08-10,20260810_081226,ABBV,Healthcare & Biotech,0.53,0.69,-0.05,0.71,0.47,0.308,Divergent
+2026-08-10,20260810_081226,ABNB,Consumer Discretionary & Staples,0.22,0.71,-0.06,-0.13,0.185,0.33,Divergent
+2026-08-10,20260810_081226,ABT,Healthcare & Biotech,0.4,0.7,-0.06,0.2,0.31,0.278,Moderate
+2026-08-10,20260810_081226,ACN,Information Technology & AI,0.27,-0.05,0.4,-0.05,0.143,0.198,Moderate
+2026-08-10,20260810_081226,ADBE,Information Technology & AI,0.26,1.0,0.33,0.0,0.398,0.369,Divergent
+2026-08-10,20260810_081226,AIG,Financials & Banking,0.66,0.44,0.55,0.61,0.565,0.082,Extreme
+2026-08-10,20260810_081226,AMAT,Information Technology & AI,0.72,0.61,-0.02,0.2,0.378,0.3,Moderate
+2026-08-10,20260810_081226,AMC,Speculative & High-Beta,0.34,0.15,0.06,-0.8,-0.062,0.438,Divergent
+2026-08-10,20260810_081226,AMD,Information Technology & AI,0.25,0.08,-0.22,-0.2,-0.022,0.197,Moderate
+2026-08-10,20260810_081226,AMGN,Healthcare & Biotech,0.42,0.2,0.21,0.25,0.27,0.089,Extreme
+2026-08-10,20260810_081226,AMP,Financials & Banking,0.25,0.28,0.62,0.64,0.448,0.183,Moderate
+2026-08-10,20260810_081226,AMZN,Information Technology & AI,0.68,0.56,0.44,0.44,0.53,0.099,Extreme
+2026-08-10,20260810_081226,ANET,Information Technology & AI,0.2,0.41,0.36,0.61,0.395,0.146,Synchronized
+2026-08-10,20260810_081226,APD,Energy & Industrials,0.0,0.21,0.62,0.2,0.258,0.225,Moderate
+2026-08-10,20260810_081226,ARM,Information Technology & AI,0.3,0.26,0.25,0.2,0.252,0.036,Extreme
+2026-08-10,20260810_081226,AVGO,Information Technology & AI,0.39,0.11,0.36,0.37,0.308,0.115,Synchronized
+2026-08-10,20260810_081226,AXP,Financials & Banking,0.46,0.29,0.42,-0.2,0.242,0.263,Moderate
+2026-08-10,20260810_081226,AZO,Consumer Discretionary & Staples,0.17,0.13,0.4,0.3,0.25,0.107,Synchronized
+2026-08-10,20260810_081226,BA,Energy & Industrials,0.38,0.25,0.22,0.2,0.262,0.07,Extreme
+2026-08-10,20260810_081226,BAC,Financials & Banking,0.72,0.28,0.51,-0.2,0.328,0.342,Divergent
+2026-08-10,20260810_081226,BB,Speculative & High-Beta,0.46,0.4,0.37,0.5,0.432,0.051,Extreme
+2026-08-10,20260810_081226,BBBY,Speculative & High-Beta,0.34,0.07,0.7,0.2,0.327,0.235,Moderate
+2026-08-10,20260810_081226,BBY,Consumer Discretionary & Staples,0.54,0.78,0.25,0.49,0.515,0.188,Moderate
+2026-08-10,20260810_081226,BDX,Healthcare & Biotech,0.65,0.51,0.42,-0.2,0.345,0.325,Divergent
+2026-08-10,20260810_081226,BK,Financials & Banking,0.12,0.35,0.51,0.0,0.245,0.198,Moderate
+2026-08-10,20260810_081226,BKNG,Consumer Discretionary & Staples,0.43,0.32,0.07,0.3,0.28,0.131,Synchronized
+2026-08-10,20260810_081226,BLK,Financials & Banking,0.72,0.49,0.65,0.62,0.62,0.083,Extreme
+2026-08-10,20260810_081226,BMY,Healthcare & Biotech,0.18,-0.0,0.2,0.3,0.17,0.108,Synchronized
+2026-08-10,20260810_081226,BSX,Healthcare & Biotech,0.58,0.26,0.23,-0.2,0.218,0.277,Moderate
+2026-08-10,20260810_081226,C,Financials & Banking,0.42,0.47,0.33,0.2,0.355,0.103,Synchronized
+2026-08-10,20260810_081226,CARR,Energy & Industrials,0.52,0.41,0.38,0.3,0.402,0.079,Extreme
+2026-08-10,20260810_081226,CAT,Energy & Industrials,0.74,0.53,0.21,0.67,0.538,0.204,Moderate
+2026-08-10,20260810_081226,CB,Financials & Banking,0.47,0.01,0.23,0.5,0.302,0.199,Moderate
+2026-08-10,20260810_081226,CBOE,Financials & Banking,0.57,0.45,0.52,0.0,0.385,0.226,Moderate
+2026-08-10,20260810_081226,CDNS,Information Technology & AI,0.51,0.67,0.15,0.0,0.332,0.269,Moderate
+2026-08-10,20260810_081226,CI,Healthcare & Biotech,0.64,0.13,0.02,0.5,0.322,0.255,Moderate
+2026-08-10,20260810_081226,CL,Consumer Discretionary & Staples,0.58,-0.33,0.56,0.5,0.328,0.381,Divergent
+2026-08-10,20260810_081226,CME,Financials & Banking,0.35,0.08,0.3,0.3,0.258,0.104,Synchronized
+2026-08-10,20260810_081226,CMG,Consumer Discretionary & Staples,0.58,0.26,0.26,-0.08,0.255,0.233,Moderate
+2026-08-10,20260810_081226,COF,Financials & Banking,0.51,0.36,0.28,-0.2,0.238,0.266,Moderate
+2026-08-10,20260810_081226,COIN,Speculative & High-Beta,0.59,0.13,0.39,0.3,0.352,0.166,Moderate
+2026-08-10,20260810_081226,COP,Energy & Industrials,0.3,0.45,0.2,0.0,0.238,0.163,Moderate
+2026-08-10,20260810_081226,COR,Healthcare & Biotech,0.43,0.46,0.49,0.34,0.43,0.056,Extreme
+2026-08-10,20260810_081226,COST,Consumer Discretionary & Staples,0.38,0.15,0.6,0.68,0.452,0.206,Moderate
+2026-08-10,20260810_081226,CRM,Information Technology & AI,0.49,0.47,-0.16,0.7,0.375,0.322,Divergent
+2026-08-10,20260810_081226,CSCO,Information Technology & AI,0.35,-0.07,-0.05,-0.08,0.037,0.181,Moderate
+2026-08-10,20260810_081226,CVNA,Speculative & High-Beta,0.3,0.15,-0.0,0.53,0.245,0.196,Moderate
+2026-08-10,20260810_081226,CVS,Healthcare & Biotech,0.43,0.11,0.03,0.4,0.243,0.175,Moderate
+2026-08-10,20260810_081226,CVX,Energy & Industrials,0.47,0.54,0.37,0.18,0.39,0.135,Synchronized
+2026-08-10,20260810_081226,DE,Energy & Industrials,0.39,0.31,0.24,0.2,0.285,0.072,Extreme
+2026-08-10,20260810_081226,DELL,Information Technology & AI,0.43,0.15,0.37,-0.2,0.188,0.247,Moderate
+2026-08-10,20260810_081226,DFS,Financials & Banking,-0.11,0.04,0.64,0.42,0.248,0.298,Moderate
+2026-08-10,20260810_081226,DG,Consumer Discretionary & Staples,0.39,0.54,0.47,0.2,0.4,0.127,Synchronized
+2026-08-10,20260810_081226,DHR,Healthcare & Biotech,0.52,0.49,0.18,0.23,0.355,0.151,Moderate
+2026-08-10,20260810_081226,DKNG,Speculative & High-Beta,0.29,0.54,0.87,0.24,0.485,0.25,Moderate
+2026-08-10,20260810_081226,DLTR,Consumer Discretionary & Staples,0.49,0.15,0.46,0.2,0.325,0.151,Moderate
+2026-08-10,20260810_081226,DXCM,Healthcare & Biotech,0.63,0.65,0.02,0.2,0.375,0.273,Moderate
+2026-08-10,20260810_081226,ECL,Energy & Industrials,0.39,-0.03,0.31,0.18,0.212,0.159,Moderate
+2026-08-10,20260810_081226,EL,Consumer Discretionary & Staples,0.35,0.18,0.22,0.0,0.188,0.125,Synchronized
+2026-08-10,20260810_081226,ELV,Healthcare & Biotech,0.68,0.03,0.42,0.2,0.332,0.244,Moderate
+2026-08-10,20260810_081226,EMR,Energy & Industrials,0.8,0.27,0.07,0.25,0.348,0.273,Moderate
+2026-08-10,20260810_081226,EOG,Energy & Industrials,0.4,0.06,0.24,0.32,0.255,0.126,Synchronized
+2026-08-10,20260810_081226,ETN,Energy & Industrials,0.51,0.45,0.35,0.58,0.473,0.084,Extreme
+2026-08-10,20260810_081226,EW,Healthcare & Biotech,0.53,0.28,0.49,0.0,0.325,0.21,Moderate
+2026-08-10,20260810_081226,FDX,Energy & Industrials,0.49,-0.01,0.08,0.36,0.23,0.203,Moderate
+2026-08-10,20260810_081226,FITB,Financials & Banking,0.84,0.29,-0.03,0.25,0.337,0.315,Divergent
+2026-08-10,20260810_081226,FTNT,Information Technology & AI,0.36,0.57,0.07,0.0,0.25,0.229,Moderate
+2026-08-10,20260810_081226,GD,Energy & Industrials,0.12,0.77,0.53,0.26,0.42,0.25,Moderate
+2026-08-10,20260810_081226,GE,Energy & Industrials,0.37,0.05,0.45,0.11,0.245,0.169,Moderate
+2026-08-10,20260810_081226,GILD,Healthcare & Biotech,0.48,0.31,0.17,0.16,0.28,0.13,Synchronized
+2026-08-10,20260810_081226,GIS,Consumer Discretionary & Staples,0.24,-0.12,0.21,0.24,0.142,0.152,Moderate
+2026-08-10,20260810_081226,GME,Speculative & High-Beta,0.52,0.14,0.8,0.48,0.485,0.234,Moderate
+2026-08-10,20260810_081226,GOOGL,Information Technology & AI,0.65,0.3,0.13,0.36,0.36,0.187,Moderate
+2026-08-10,20260810_081226,GS,Financials & Banking,0.58,0.31,0.08,0.2,0.292,0.185,Moderate
+2026-08-10,20260810_081226,HCA,Healthcare & Biotech,0.8,0.64,0.11,0.37,0.48,0.263,Moderate
+2026-08-10,20260810_081226,HD,Consumer Discretionary & Staples,0.25,0.34,-0.04,0.2,0.188,0.141,Synchronized
+2026-08-10,20260810_081226,HES,Energy & Industrials,0.44,0.11,0.14,0.67,0.34,0.23,Moderate
+2026-08-10,20260810_081226,HIG,Financials & Banking,0.5,0.01,0.62,0.3,0.358,0.231,Moderate
+2026-08-10,20260810_081226,HLT,Consumer Discretionary & Staples,0.46,0.64,0.27,-0.14,0.308,0.29,Moderate
+2026-08-10,20260810_081226,HON,Energy & Industrials,0.06,0.39,0.27,0.29,0.252,0.12,Synchronized
+2026-08-10,20260810_081226,HOOD,Speculative & High-Beta,0.04,-0.03,0.66,-0.17,0.125,0.318,Divergent
+2026-08-10,20260810_081226,HPQ,Information Technology & AI,0.24,0.12,0.4,0.5,0.315,0.146,Synchronized
+2026-08-10,20260810_081226,HSY,Consumer Discretionary & Staples,0.37,0.47,0.15,0.52,0.378,0.142,Synchronized
+2026-08-10,20260810_081226,HUM,Healthcare & Biotech,0.27,0.15,0.21,0.2,0.208,0.043,Synchronized
+2026-08-10,20260810_081226,IBM,Information Technology & AI,0.44,-0.4,-0.02,0.2,0.055,0.309,Divergent
+2026-08-10,20260810_081226,ICE,Financials & Banking,0.25,0.35,0.15,0.32,0.268,0.077,Extreme
+2026-08-10,20260810_081226,IDXX,Healthcare & Biotech,0.11,0.46,0.13,0.17,0.218,0.142,Synchronized
+2026-08-10,20260810_081226,INTC,Information Technology & AI,0.42,0.41,0.6,0.6,0.507,0.093,Extreme
+2026-08-10,20260810_081226,INTU,Information Technology & AI,0.43,0.0,0.47,-0.8,0.025,0.511,Divergent
+2026-08-10,20260810_081226,IONQ,Speculative & High-Beta,0.31,0.23,0.17,0.65,0.34,0.186,Moderate
+2026-08-10,20260810_081226,IQV,Healthcare & Biotech,0.62,0.11,0.39,0.0,0.28,0.242,Moderate
+2026-08-10,20260810_081226,ISRG,Healthcare & Biotech,0.72,0.72,0.66,0.41,0.628,0.128,Synchronized
+2026-08-10,20260810_081226,IT,Information Technology & AI,0.3,-0.5,0.63,0.3,0.182,0.416,Divergent
+2026-08-10,20260810_081226,ITW,Energy & Industrials,0.25,0.35,-0.16,0.2,0.16,0.192,Moderate
+2026-08-10,20260810_081226,JCI,Energy & Industrials,0.19,0.37,0.35,0.0,0.228,0.149,Synchronized
+2026-08-10,20260810_081226,JNJ,Healthcare & Biotech,0.45,0.67,0.41,0.2,0.432,0.167,Moderate
+2026-08-10,20260810_081226,JPM,Financials & Banking,0.13,-0.03,0.21,0.26,0.143,0.11,Synchronized
+2026-08-10,20260810_081226,K,Consumer Discretionary & Staples,0.11,0.22,0.1,0.5,0.232,0.161,Moderate
+2026-08-10,20260810_081226,KEY,Financials & Banking,0.66,0.32,0.19,0.0,0.292,0.241,Moderate
+2026-08-10,20260810_081226,KLAC,Information Technology & AI,0.61,-0.33,0.85,0.19,0.33,0.448,Divergent
+2026-08-10,20260810_081226,KMB,Consumer Discretionary & Staples,0.51,0.16,0.29,-0.09,0.218,0.217,Moderate
+2026-08-10,20260810_081226,KMI,Energy & Industrials,0.24,0.53,0.12,0.2,0.272,0.155,Moderate
+2026-08-10,20260810_081226,KO,Consumer Discretionary & Staples,0.5,0.06,0.08,0.92,0.39,0.353,Divergent
+2026-08-10,20260810_081226,KOSS,Speculative & High-Beta,0.05,0.2,-0.13,0.16,0.07,0.128,Synchronized
+2026-08-10,20260810_081226,KR,Consumer Discretionary & Staples,0.62,0.64,0.43,0.2,0.472,0.177,Moderate
+2026-08-10,20260810_081226,LCID,Speculative & High-Beta,0.64,0.5,0.54,0.05,0.433,0.227,Moderate
+2026-08-10,20260810_081226,LIN,Energy & Industrials,0.32,0.21,0.26,0.51,0.325,0.114,Synchronized
+2026-08-10,20260810_081226,LLY,Healthcare & Biotech,0.43,0.31,0.24,0.2,0.295,0.087,Extreme
+2026-08-10,20260810_081226,LMT,Energy & Industrials,0.36,0.46,0.13,0.16,0.278,0.138,Synchronized
+2026-08-10,20260810_081226,LOW,Consumer Discretionary & Staples,0.15,-0.27,0.69,-0.5,0.017,0.453,Divergent
+2026-08-10,20260810_081226,LRCX,Information Technology & AI,0.15,-0.04,0.18,0.01,0.075,0.092,Synchronized
+2026-08-10,20260810_081226,MA,Financials & Banking,0.72,0.17,0.13,0.0,0.255,0.276,Moderate
+2026-08-10,20260810_081226,MAR,Consumer Discretionary & Staples,0.61,0.14,0.58,0.5,0.458,0.188,Moderate
+2026-08-10,20260810_081226,MARA,Speculative & High-Beta,0.06,0.34,0.38,0.0,0.195,0.167,Moderate
+2026-08-10,20260810_081226,MCD,Consumer Discretionary & Staples,0.61,0.18,0.12,0.36,0.318,0.191,Moderate
+2026-08-10,20260810_081226,MCHP,Information Technology & AI,0.47,0.12,0.49,0.21,0.322,0.161,Moderate
+2026-08-10,20260810_081226,MCK,Healthcare & Biotech,0.64,0.28,0.18,0.17,0.318,0.191,Moderate
+2026-08-10,20260810_081226,MCO,Financials & Banking,0.36,0.7,-0.03,0.2,0.308,0.266,Moderate
+2026-08-10,20260810_081226,MDLZ,Consumer Discretionary & Staples,0.4,0.09,0.3,0.6,0.348,0.184,Moderate
+2026-08-10,20260810_081226,MDT,Healthcare & Biotech,0.38,0.53,0.48,0.5,0.473,0.056,Extreme
+2026-08-10,20260810_081226,MET,Financials & Banking,0.8,0.34,0.19,0.12,0.363,0.265,Moderate
+2026-08-10,20260810_081226,META,Information Technology & AI,0.65,-0.3,0.24,-0.05,0.135,0.353,Divergent
+2026-08-10,20260810_081226,MMM,Energy & Industrials,0.28,0.4,0.66,0.23,0.392,0.166,Moderate
+2026-08-10,20260810_081226,MO,Consumer Discretionary & Staples,0.61,0.63,0.76,0.3,0.575,0.169,Moderate
+2026-08-10,20260810_081226,MPC,Energy & Industrials,0.23,0.23,-0.02,0.5,0.235,0.184,Moderate
+2026-08-10,20260810_081226,MPWR,Information Technology & AI,0.88,0.52,0.56,0.19,0.538,0.244,Moderate
+2026-08-10,20260810_081226,MRK,Healthcare & Biotech,0.4,0.47,0.23,0.3,0.35,0.092,Extreme
+2026-08-10,20260810_081226,MS,Financials & Banking,0.38,0.72,0.3,0.5,0.475,0.158,Moderate
+2026-08-10,20260810_081226,MSFT,Information Technology & AI,0.82,0.64,0.09,0.3,0.462,0.285,Moderate
+2026-08-10,20260810_081226,MSTR,Speculative & High-Beta,-0.14,0.39,0.44,0.7,0.348,0.305,Divergent
+2026-08-10,20260810_081226,MTD,Healthcare & Biotech,0.5,0.26,0.4,0.0,0.29,0.188,Moderate
+2026-08-10,20260810_081226,MU,Information Technology & AI,0.65,0.61,0.55,-0.23,0.395,0.363,Divergent
+2026-08-10,20260810_081226,NKE,Consumer Discretionary & Staples,0.52,0.42,0.56,0.06,0.39,0.197,Moderate
+2026-08-10,20260810_081226,NOC,Energy & Industrials,0.37,0.1,0.47,0.3,0.31,0.135,Synchronized
+2026-08-10,20260810_081226,NOW,Information Technology & AI,0.27,0.39,0.29,0.24,0.298,0.056,Extreme
+2026-08-10,20260810_081226,NTRS,Financials & Banking,0.53,0.18,-0.12,0.0,0.148,0.245,Moderate
+2026-08-10,20260810_081226,NVDA,Information Technology & AI,0.78,-0.5,0.15,0.32,0.188,0.459,Divergent
+2026-08-10,20260810_081226,NXPI,Information Technology & AI,0.35,-0.24,0.27,0.2,0.145,0.229,Moderate
+2026-08-10,20260810_081226,ON,Information Technology & AI,0.55,0.2,0.48,0.0,0.308,0.221,Moderate
+2026-08-10,20260810_081226,ORCL,Information Technology & AI,0.4,0.34,0.59,0.59,0.48,0.112,Synchronized
+2026-08-10,20260810_081226,ORLY,Consumer Discretionary & Staples,0.38,0.09,0.05,0.0,0.13,0.148,Synchronized
+2026-08-10,20260810_081226,OXY,Energy & Industrials,0.38,-0.18,0.79,0.45,0.36,0.348,Divergent
+2026-08-10,20260810_081226,PANW,Information Technology & AI,0.03,0.19,0.08,0.31,0.152,0.108,Synchronized
+2026-08-10,20260810_081226,PEP,Consumer Discretionary & Staples,0.47,0.1,-0.28,0.3,0.147,0.279,Moderate
+2026-08-10,20260810_081226,PFE,Healthcare & Biotech,0.47,-0.06,-0.02,0.46,0.212,0.253,Moderate
+2026-08-10,20260810_081226,PG,Consumer Discretionary & Staples,0.37,-0.01,0.16,0.3,0.205,0.145,Synchronized
+2026-08-10,20260810_081226,PH,Energy & Industrials,0.69,0.11,0.37,0.14,0.328,0.232,Moderate
+2026-08-10,20260810_081226,PLTR,Speculative & High-Beta,0.49,0.21,0.43,0.44,0.392,0.108,Synchronized
+2026-08-10,20260810_081226,PM,Consumer Discretionary & Staples,0.3,0.21,0.44,0.2,0.288,0.096,Extreme
+2026-08-10,20260810_081226,PNC,Financials & Banking,0.2,0.24,0.47,0.3,0.302,0.103,Synchronized
+2026-08-10,20260810_081226,PRU,Financials & Banking,0.31,-0.15,0.36,0.21,0.182,0.199,Moderate
+2026-08-10,20260810_081226,PSX,Energy & Industrials,0.35,0.49,0.5,-0.2,0.285,0.286,Moderate
+2026-08-10,20260810_081226,PYPL,Financials & Banking,0.47,0.28,0.5,0.64,0.473,0.128,Synchronized
+2026-08-10,20260810_081226,QCOM,Information Technology & AI,0.65,0.63,0.8,0.48,0.64,0.113,Synchronized
+2026-08-10,20260810_081226,RBLX,Speculative & High-Beta,0.36,0.19,0.51,0.22,0.32,0.127,Synchronized
+2026-08-10,20260810_081226,REGN,Healthcare & Biotech,0.36,0.1,0.08,0.14,0.17,0.112,Synchronized
+2026-08-10,20260810_081226,RF,Financials & Banking,0.23,1.0,0.31,0.5,0.51,0.299,Moderate
+2026-08-10,20260810_081226,RIOT,Speculative & High-Beta,0.23,0.32,0.13,0.21,0.222,0.068,Synchronized
+2026-08-10,20260810_081226,RIVN,Speculative & High-Beta,0.47,0.09,0.46,0.8,0.455,0.251,Moderate
+2026-08-10,20260810_081226,RMD,Healthcare & Biotech,0.44,-0.03,0.35,-0.2,0.14,0.264,Moderate
+2026-08-10,20260810_081226,ROKU,Speculative & High-Beta,0.3,0.55,-0.03,0.11,0.232,0.218,Moderate
+2026-08-10,20260810_081226,ROSS,Consumer Discretionary & Staples,0.32,0.4,0.46,0.14,0.33,0.12,Synchronized
+2026-08-10,20260810_081226,RSG,Energy & Industrials,0.13,0.21,-0.09,0.81,0.265,0.333,Divergent
+2026-08-10,20260810_081226,SBUX,Consumer Discretionary & Staples,0.21,-0.03,0.37,0.06,0.153,0.152,Moderate
+2026-08-10,20260810_081226,SCHW,Financials & Banking,0.45,0.77,0.79,0.49,0.625,0.156,Moderate
+2026-08-10,20260810_081226,SHW,Energy & Industrials,0.54,0.34,0.15,0.2,0.308,0.151,Moderate
+2026-08-10,20260810_081226,SLB,Energy & Industrials,0.33,0.52,0.05,0.3,0.3,0.167,Moderate
+2026-08-10,20260810_081226,SMCI,Information Technology & AI,0.03,0.63,0.51,0.24,0.352,0.234,Moderate
+2026-08-10,20260810_081226,SNPS,Information Technology & AI,0.28,-0.13,0.58,0.2,0.232,0.253,Moderate
+2026-08-10,20260810_081226,SOFI,Speculative & High-Beta,0.64,0.62,0.39,0.31,0.49,0.143,Synchronized
+2026-08-10,20260810_081226,SPGI,Financials & Banking,0.56,0.26,0.1,0.57,0.372,0.201,Moderate
+2026-08-10,20260810_081226,STT,Financials & Banking,0.61,0.97,0.26,0.2,0.51,0.308,Divergent
+2026-08-10,20260810_081226,STX,Information Technology & AI,0.49,0.53,-0.06,-0.5,0.115,0.425,Divergent
+2026-08-10,20260810_081226,SYK,Healthcare & Biotech,0.58,-0.04,0.26,0.49,0.322,0.24,Moderate
+2026-08-10,20260810_081226,TEL,Information Technology & AI,0.43,0.63,0.62,0.63,0.578,0.085,Extreme
+2026-08-10,20260810_081226,TFC,Financials & Banking,0.29,0.01,0.27,0.34,0.228,0.128,Synchronized
+2026-08-10,20260810_081226,TGT,Consumer Discretionary & Staples,0.52,0.83,0.59,0.08,0.505,0.271,Moderate
+2026-08-10,20260810_081226,TJX,Consumer Discretionary & Staples,0.11,0.64,-0.19,0.2,0.19,0.297,Moderate
+2026-08-10,20260810_081226,TMO,Healthcare & Biotech,0.55,0.4,0.65,0.73,0.582,0.123,Synchronized
+2026-08-10,20260810_081226,TRV,Financials & Banking,0.43,0.55,-0.14,0.2,0.26,0.263,Moderate
+2026-08-10,20260810_081226,TSLA,Consumer Discretionary & Staples,0.5,0.68,0.29,0.15,0.405,0.202,Moderate
+2026-08-10,20260810_081226,TXN,Information Technology & AI,0.42,0.4,0.03,0.02,0.218,0.193,Moderate
+2026-08-10,20260810_081226,UNH,Healthcare & Biotech,0.67,0.46,0.64,0.55,0.58,0.082,Extreme
+2026-08-10,20260810_081226,UNP,Energy & Industrials,0.45,0.42,0.65,0.3,0.455,0.126,Synchronized
+2026-08-10,20260810_081226,UPS,Energy & Industrials,0.16,-0.0,0.31,0.48,0.238,0.178,Moderate
+2026-08-10,20260810_081226,UPST,Speculative & High-Beta,0.51,0.15,0.73,0.0,0.348,0.288,Moderate
+2026-08-10,20260810_081226,USB,Financials & Banking,0.47,0.51,0.28,0.0,0.315,0.202,Moderate
+2026-08-10,20260810_081226,V,Financials & Banking,0.58,0.1,0.38,0.5,0.39,0.182,Moderate
+2026-08-10,20260810_081226,VLO,Energy & Industrials,0.71,-0.0,0.03,0.0,0.185,0.303,Divergent
+2026-08-10,20260810_081226,VRTX,Healthcare & Biotech,0.06,0.4,0.24,0.33,0.258,0.127,Synchronized
+2026-08-10,20260810_081226,WDC,Information Technology & AI,0.64,0.25,0.02,0.5,0.353,0.237,Moderate
+2026-08-10,20260810_081226,WFC,Financials & Banking,0.45,0.34,0.31,0.52,0.405,0.084,Extreme
+2026-08-10,20260810_081226,WM,Energy & Industrials,0.25,0.5,0.34,0.0,0.272,0.181,Moderate
+2026-08-10,20260810_081226,WMT,Consumer Discretionary & Staples,0.68,0.21,0.12,0.8,0.452,0.292,Moderate
+2026-08-10,20260810_081226,WST,Healthcare & Biotech,0.44,0.23,-0.03,0.2,0.21,0.167,Moderate
+2026-08-10,20260810_081226,XOM,Energy & Industrials,0.9,-0.18,0.3,0.4,0.355,0.384,Divergent
+2026-08-10,20260810_081226,YUM,Consumer Discretionary & Staples,0.43,0.23,0.11,-0.2,0.143,0.228,Moderate
+2026-08-10,20260810_081226,ZTS,Healthcare & Biotech,0.69,0.43,0.14,0.0,0.315,0.266,Moderate
+2026-08-11,20260811_080419,A,Healthcare & Biotech,0.56,0.22,-0.11,0.5,0.292,0.265,Moderate
+2026-08-11,20260811_080419,AAPL,Information Technology & AI,0.25,-0.09,0.56,0.25,0.243,0.23,Moderate
+2026-08-11,20260811_080419,ABBV,Healthcare & Biotech,0.41,-0.0,0.53,-0.1,0.21,0.266,Moderate
+2026-08-11,20260811_080419,ABNB,Consumer Discretionary & Staples,0.23,0.53,0.4,0.1,0.315,0.163,Moderate
+2026-08-11,20260811_080419,ABT,Healthcare & Biotech,0.54,-0.1,0.3,0.2,0.235,0.23,Moderate
+2026-08-11,20260811_080419,ACN,Information Technology & AI,0.47,0.49,0.55,0.16,0.418,0.152,Moderate
+2026-08-11,20260811_080419,ADBE,Information Technology & AI,-0.35,-0.03,0.47,0.0,0.022,0.293,Moderate
+2026-08-11,20260811_080419,AIG,Financials & Banking,0.51,0.09,0.44,0.7,0.435,0.221,Moderate
+2026-08-11,20260811_080419,AMAT,Information Technology & AI,0.3,0.38,0.07,0.2,0.238,0.116,Synchronized
+2026-08-11,20260811_080419,AMC,Speculative & High-Beta,0.33,0.25,0.72,-0.8,0.125,0.563,Divergent
+2026-08-11,20260811_080419,AMD,Information Technology & AI,0.68,0.43,0.42,0.48,0.502,0.105,Synchronized
+2026-08-11,20260811_080419,AMGN,Healthcare & Biotech,0.69,0.18,0.15,0.31,0.332,0.215,Moderate
+2026-08-11,20260811_080419,AMP,Financials & Banking,0.42,0.17,0.22,0.23,0.26,0.095,Extreme
+2026-08-11,20260811_080419,AMZN,Information Technology & AI,0.75,0.6,0.64,0.17,0.54,0.221,Moderate
+2026-08-11,20260811_080419,ANET,Information Technology & AI,0.59,-0.17,0.09,0.26,0.192,0.276,Moderate
+2026-08-11,20260811_080419,APD,Energy & Industrials,0.37,0.55,0.26,0.2,0.345,0.133,Synchronized
+2026-08-11,20260811_080419,ARM,Information Technology & AI,0.46,0.49,0.34,0.2,0.372,0.114,Synchronized
+2026-08-11,20260811_080419,AVGO,Information Technology & AI,0.64,0.57,0.23,-0.11,0.332,0.299,Moderate
+2026-08-11,20260811_080419,AXP,Financials & Banking,0.6,0.15,0.09,-0.2,0.16,0.286,Moderate
+2026-08-11,20260811_080419,AZO,Consumer Discretionary & Staples,0.2,0.16,0.01,0.3,0.167,0.104,Synchronized
+2026-08-11,20260811_080419,BA,Energy & Industrials,0.52,0.06,0.42,0.2,0.3,0.181,Moderate
+2026-08-11,20260811_080419,BAC,Financials & Banking,0.42,0.21,-0.14,-0.2,0.072,0.254,Moderate
+2026-08-11,20260811_080419,BB,Speculative & High-Beta,0.07,0.49,0.19,0.0,0.188,0.187,Moderate
+2026-08-11,20260811_080419,BBBY,Speculative & High-Beta,0.28,0.12,0.65,0.0,0.262,0.245,Moderate
+2026-08-11,20260811_080419,BBY,Consumer Discretionary & Staples,0.14,0.1,0.47,0.43,0.285,0.166,Moderate
+2026-08-11,20260811_080419,BDX,Healthcare & Biotech,0.24,0.33,0.2,-0.2,0.143,0.203,Moderate
+2026-08-11,20260811_080419,BK,Financials & Banking,0.61,0.49,0.78,0.0,0.47,0.29,Moderate
+2026-08-11,20260811_080419,BKNG,Consumer Discretionary & Staples,0.5,0.4,0.36,0.0,0.315,0.189,Moderate
+2026-08-11,20260811_080419,BLK,Financials & Banking,0.39,0.43,-0.01,0.0,0.202,0.208,Moderate
+2026-08-11,20260811_080419,BMY,Healthcare & Biotech,0.54,0.34,0.36,0.53,0.443,0.093,Extreme
+2026-08-11,20260811_080419,BSX,Healthcare & Biotech,0.08,0.6,0.11,-0.2,0.147,0.288,Moderate
+2026-08-11,20260811_080419,C,Financials & Banking,0.56,0.22,0.53,0.0,0.328,0.231,Moderate
+2026-08-11,20260811_080419,CARR,Energy & Industrials,0.57,0.61,0.42,0.2,0.45,0.161,Moderate
+2026-08-11,20260811_080419,CAT,Energy & Industrials,0.39,0.27,0.18,0.68,0.38,0.189,Moderate
+2026-08-11,20260811_080419,CB,Financials & Banking,0.61,0.79,0.48,0.5,0.595,0.123,Synchronized
+2026-08-11,20260811_080419,CBOE,Financials & Banking,0.41,-0.18,0.36,-0.2,0.097,0.288,Moderate
+2026-08-11,20260811_080419,CDNS,Information Technology & AI,0.06,0.03,0.23,0.0,0.08,0.089,Synchronized
+2026-08-11,20260811_080419,CI,Healthcare & Biotech,0.66,0.23,0.11,0.5,0.375,0.217,Moderate
+2026-08-11,20260811_080419,CL,Consumer Discretionary & Staples,0.03,-0.04,0.38,0.5,0.218,0.228,Moderate
+2026-08-11,20260811_080419,CME,Financials & Banking,0.6,0.21,0.45,0.2,0.365,0.169,Moderate
+2026-08-11,20260811_080419,CMG,Consumer Discretionary & Staples,0.44,-0.11,0.17,0.1,0.15,0.197,Moderate
+2026-08-11,20260811_080419,COF,Financials & Banking,0.66,0.11,0.56,-0.2,0.283,0.347,Divergent
+2026-08-11,20260811_080419,COIN,Speculative & High-Beta,0.78,0.04,0.36,-0.15,0.258,0.352,Divergent
+2026-08-11,20260811_080419,COP,Energy & Industrials,0.12,0.32,0.46,0.27,0.292,0.122,Synchronized
+2026-08-11,20260811_080419,COR,Healthcare & Biotech,0.54,0.62,0.31,0.37,0.46,0.125,Synchronized
+2026-08-11,20260811_080419,COST,Consumer Discretionary & Staples,0.47,0.58,0.13,0.23,0.352,0.18,Moderate
+2026-08-11,20260811_080419,CRM,Information Technology & AI,0.52,0.24,-0.16,0.7,0.325,0.324,Divergent
+2026-08-11,20260811_080419,CSCO,Information Technology & AI,0.28,0.54,0.4,-0.03,0.298,0.21,Moderate
+2026-08-11,20260811_080419,CVNA,Speculative & High-Beta,0.5,0.35,0.33,0.68,0.465,0.14,Synchronized
+2026-08-11,20260811_080419,CVS,Healthcare & Biotech,0.46,0.51,0.4,0.19,0.39,0.122,Synchronized
+2026-08-11,20260811_080419,CVX,Energy & Industrials,0.18,0.57,0.85,0.08,0.42,0.308,Divergent
+2026-08-11,20260811_080419,DE,Energy & Industrials,0.34,0.62,0.19,0.2,0.337,0.174,Moderate
+2026-08-11,20260811_080419,DELL,Information Technology & AI,0.42,0.17,0.22,-0.2,0.152,0.224,Moderate
+2026-08-11,20260811_080419,DFS,Financials & Banking,0.04,0.04,0.19,0.38,0.162,0.14,Synchronized
+2026-08-11,20260811_080419,DG,Consumer Discretionary & Staples,0.31,0.17,0.05,0.2,0.182,0.093,Synchronized
+2026-08-11,20260811_080419,DHR,Healthcare & Biotech,-0.15,0.56,0.7,0.2,0.327,0.331,Divergent
+2026-08-11,20260811_080419,DKNG,Speculative & High-Beta,0.23,0.23,0.06,0.17,0.173,0.069,Synchronized
+2026-08-11,20260811_080419,DLTR,Consumer Discretionary & Staples,0.45,0.06,0.72,0.2,0.358,0.252,Moderate
+2026-08-11,20260811_080419,DXCM,Healthcare & Biotech,0.42,0.14,0.26,0.2,0.255,0.104,Synchronized
+2026-08-11,20260811_080419,ECL,Energy & Industrials,-0.01,0.17,0.16,-0.12,0.05,0.121,Synchronized
+2026-08-11,20260811_080419,EL,Consumer Discretionary & Staples,0.05,0.09,0.28,0.0,0.105,0.106,Synchronized
+2026-08-11,20260811_080419,ELV,Healthcare & Biotech,0.6,0.24,0.78,0.2,0.455,0.244,Moderate
+2026-08-11,20260811_080419,EMR,Energy & Industrials,0.5,0.23,0.69,0.26,0.42,0.188,Moderate
+2026-08-11,20260811_080419,EOG,Energy & Industrials,0.02,0.07,0.5,0.32,0.227,0.194,Moderate
+2026-08-11,20260811_080419,ETN,Energy & Industrials,0.55,0.07,0.3,0.03,0.238,0.208,Moderate
+2026-08-11,20260811_080419,EW,Healthcare & Biotech,0.72,0.5,0.43,0.0,0.412,0.261,Moderate
+2026-08-11,20260811_080419,FDX,Energy & Industrials,0.52,0.21,0.98,0.74,0.612,0.284,Moderate
+2026-08-11,20260811_080419,FITB,Financials & Banking,0.18,0.17,0.0,0.36,0.178,0.127,Synchronized
+2026-08-11,20260811_080419,FTNT,Information Technology & AI,0.68,0.36,0.22,0.0,0.315,0.247,Moderate
+2026-08-11,20260811_080419,GD,Energy & Industrials,0.49,0.41,0.16,0.1,0.29,0.164,Moderate
+2026-08-11,20260811_080419,GE,Energy & Industrials,0.54,0.17,0.14,-0.04,0.202,0.211,Moderate
+2026-08-11,20260811_080419,GILD,Healthcare & Biotech,0.11,0.45,0.69,0.07,0.33,0.255,Moderate
+2026-08-11,20260811_080419,GIS,Consumer Discretionary & Staples,0.34,-0.03,0.19,0.1,0.15,0.135,Synchronized
+2026-08-11,20260811_080419,GME,Speculative & High-Beta,0.29,0.38,0.05,0.42,0.285,0.144,Synchronized
+2026-08-11,20260811_080419,GOOGL,Information Technology & AI,0.58,0.29,0.53,0.13,0.382,0.182,Moderate
+2026-08-11,20260811_080419,GS,Financials & Banking,0.52,-0.11,0.07,-0.2,0.07,0.277,Moderate
+2026-08-11,20260811_080419,HCA,Healthcare & Biotech,0.66,0.36,0.4,0.03,0.362,0.224,Moderate
+2026-08-11,20260811_080419,HD,Consumer Discretionary & Staples,0.36,0.24,0.42,0.2,0.305,0.089,Extreme
+2026-08-11,20260811_080419,HES,Energy & Industrials,0.69,0.48,0.28,0.32,0.442,0.161,Moderate
+2026-08-11,20260811_080419,HIG,Financials & Banking,0.48,0.16,0.21,0.3,0.288,0.122,Synchronized
+2026-08-11,20260811_080419,HLT,Consumer Discretionary & Staples,0.08,0.18,-0.11,0.28,0.108,0.144,Synchronized
+2026-08-11,20260811_080419,HON,Energy & Industrials,0.77,-0.02,0.46,0.42,0.408,0.282,Moderate
+2026-08-11,20260811_080419,HOOD,Speculative & High-Beta,0.35,0.41,-0.1,0.1,0.19,0.204,Moderate
+2026-08-11,20260811_080419,HPQ,Information Technology & AI,0.36,0.13,0.52,0.28,0.322,0.141,Synchronized
+2026-08-11,20260811_080419,HSY,Consumer Discretionary & Staples,0.24,0.4,0.29,0.22,0.288,0.07,Extreme
+2026-08-11,20260811_080419,HUM,Healthcare & Biotech,0.47,0.13,0.28,0.3,0.295,0.121,Synchronized
+2026-08-11,20260811_080419,IBM,Information Technology & AI,0.55,-0.02,0.21,-0.2,0.135,0.28,Moderate
+2026-08-11,20260811_080419,ICE,Financials & Banking,0.47,0.3,0.25,0.72,0.435,0.184,Moderate
+2026-08-11,20260811_080419,IDXX,Healthcare & Biotech,0.23,0.49,0.7,0.24,0.415,0.195,Moderate
+2026-08-11,20260811_080419,INTC,Information Technology & AI,0.32,0.17,-0.05,0.32,0.19,0.151,Moderate
+2026-08-11,20260811_080419,INTU,Information Technology & AI,0.23,0.66,-0.06,-0.8,0.008,0.532,Divergent
+2026-08-11,20260811_080419,IONQ,Speculative & High-Beta,0.6,0.1,0.29,0.44,0.358,0.185,Moderate
+2026-08-11,20260811_080419,IQV,Healthcare & Biotech,0.22,0.6,-0.14,0.0,0.17,0.279,Moderate
+2026-08-11,20260811_080419,ISRG,Healthcare & Biotech,0.43,0.53,0.35,0.61,0.48,0.098,Extreme
+2026-08-11,20260811_080419,IT,Information Technology & AI,0.35,-0.5,0.06,0.3,0.052,0.337,Divergent
+2026-08-11,20260811_080419,ITW,Energy & Industrials,0.47,0.21,0.48,0.2,0.34,0.135,Synchronized
+2026-08-11,20260811_080419,JCI,Energy & Industrials,0.57,0.38,-0.06,0.0,0.222,0.262,Moderate
+2026-08-11,20260811_080419,JNJ,Healthcare & Biotech,0.42,0.37,0.11,0.2,0.275,0.125,Synchronized
+2026-08-11,20260811_080419,JPM,Financials & Banking,0.44,0.37,0.25,0.47,0.382,0.085,Extreme
+2026-08-11,20260811_080419,K,Consumer Discretionary & Staples,0.33,0.33,-0.01,0.5,0.288,0.185,Moderate
+2026-08-11,20260811_080419,KEY,Financials & Banking,0.43,0.42,-0.01,0.0,0.21,0.215,Moderate
+2026-08-11,20260811_080419,KLAC,Information Technology & AI,0.57,0.43,-0.11,0.62,0.378,0.29,Moderate
+2026-08-11,20260811_080419,KMB,Consumer Discretionary & Staples,0.16,0.28,0.55,0.05,0.26,0.186,Moderate
+2026-08-11,20260811_080419,KMI,Energy & Industrials,0.89,0.53,0.34,0.2,0.49,0.259,Moderate
+2026-08-11,20260811_080419,KO,Consumer Discretionary & Staples,0.08,0.4,0.17,0.71,0.34,0.243,Moderate
+2026-08-11,20260811_080419,KOSS,Speculative & High-Beta,0.73,0.03,0.49,0.57,0.455,0.26,Moderate
+2026-08-11,20260811_080419,KR,Consumer Discretionary & Staples,0.2,0.83,0.36,0.2,0.398,0.258,Moderate
+2026-08-11,20260811_080419,LCID,Speculative & High-Beta,0.33,0.21,0.44,0.63,0.402,0.154,Moderate
+2026-08-11,20260811_080419,LIN,Energy & Industrials,0.11,0.18,0.2,0.14,0.158,0.035,Synchronized
+2026-08-11,20260811_080419,LLY,Healthcare & Biotech,0.74,0.61,0.77,0.2,0.58,0.227,Moderate
+2026-08-11,20260811_080419,LMT,Energy & Industrials,0.36,0.04,0.32,0.51,0.308,0.17,Moderate
+2026-08-11,20260811_080419,LOW,Consumer Discretionary & Staples,0.52,-0.46,0.36,-0.5,-0.02,0.464,Divergent
+2026-08-11,20260811_080419,LRCX,Information Technology & AI,0.66,0.34,-0.08,0.15,0.268,0.271,Moderate
+2026-08-11,20260811_080419,MA,Financials & Banking,0.46,0.37,0.08,0.0,0.228,0.192,Moderate
+2026-08-11,20260811_080419,MAR,Consumer Discretionary & Staples,0.52,0.55,0.19,0.5,0.44,0.145,Synchronized
+2026-08-11,20260811_080419,MARA,Speculative & High-Beta,0.52,0.42,0.53,0.29,0.44,0.097,Extreme
+2026-08-11,20260811_080419,MCD,Consumer Discretionary & Staples,0.3,0.35,0.42,0.4,0.367,0.047,Extreme
+2026-08-11,20260811_080419,MCHP,Information Technology & AI,0.48,0.3,0.34,0.36,0.37,0.067,Extreme
+2026-08-11,20260811_080419,MCK,Healthcare & Biotech,0.4,0.31,0.25,0.43,0.348,0.072,Extreme
+2026-08-11,20260811_080419,MCO,Financials & Banking,0.38,0.35,0.31,0.2,0.31,0.068,Extreme
+2026-08-11,20260811_080419,MDLZ,Consumer Discretionary & Staples,0.11,-0.43,-0.26,0.72,0.035,0.441,Divergent
+2026-08-11,20260811_080419,MDT,Healthcare & Biotech,0.56,0.2,0.43,0.5,0.422,0.136,Synchronized
+2026-08-11,20260811_080419,MET,Financials & Banking,0.38,0.03,0.26,0.24,0.228,0.126,Synchronized
+2026-08-11,20260811_080419,META,Information Technology & AI,0.72,-0.22,0.02,0.18,0.175,0.345,Divergent
+2026-08-11,20260811_080419,MMM,Energy & Industrials,0.02,0.24,0.44,-0.07,0.157,0.198,Moderate
+2026-08-11,20260811_080419,MO,Consumer Discretionary & Staples,0.43,0.06,0.1,0.3,0.222,0.15,Moderate
+2026-08-11,20260811_080419,MPC,Energy & Industrials,0.76,0.71,0.18,0.5,0.538,0.228,Moderate
+2026-08-11,20260811_080419,MPWR,Information Technology & AI,0.54,0.65,0.31,0.17,0.418,0.188,Moderate
+2026-08-11,20260811_080419,MRK,Healthcare & Biotech,0.52,0.48,0.68,0.3,0.495,0.135,Synchronized
+2026-08-11,20260811_080419,MS,Financials & Banking,0.42,0.09,0.53,0.2,0.31,0.174,Moderate
+2026-08-11,20260811_080419,MSFT,Information Technology & AI,0.72,0.17,0.33,0.3,0.38,0.205,Moderate
+2026-08-11,20260811_080419,MSTR,Speculative & High-Beta,0.41,0.36,0.36,-0.08,0.262,0.199,Moderate
+2026-08-11,20260811_080419,MTD,Healthcare & Biotech,0.31,0.48,0.26,0.0,0.262,0.172,Moderate
+2026-08-11,20260811_080419,MU,Information Technology & AI,0.3,0.31,0.5,0.3,0.352,0.085,Extreme
+2026-08-11,20260811_080419,NKE,Consumer Discretionary & Staples,0.36,-0.12,0.23,0.21,0.17,0.177,Moderate
+2026-08-11,20260811_080419,NOC,Energy & Industrials,0.38,0.12,0.37,0.0,0.218,0.163,Moderate
+2026-08-11,20260811_080419,NOW,Information Technology & AI,0.36,0.15,0.05,0.12,0.17,0.116,Synchronized
+2026-08-11,20260811_080419,NTRS,Financials & Banking,0.32,0.4,0.37,-0.5,0.147,0.375,Divergent
+2026-08-11,20260811_080419,NVDA,Information Technology & AI,0.6,-0.5,-0.12,0.63,0.152,0.482,Divergent
+2026-08-11,20260811_080419,NXPI,Information Technology & AI,0.38,0.35,0.16,0.2,0.272,0.094,Extreme
+2026-08-11,20260811_080419,ON,Information Technology & AI,0.44,0.07,0.29,0.0,0.2,0.175,Moderate
+2026-08-11,20260811_080419,ORCL,Information Technology & AI,0.65,0.37,0.6,0.52,0.535,0.106,Synchronized
+2026-08-11,20260811_080419,ORLY,Consumer Discretionary & Staples,0.42,0.63,0.47,0.0,0.38,0.233,Moderate
+2026-08-11,20260811_080419,OXY,Energy & Industrials,0.48,0.22,0.3,0.66,0.415,0.17,Moderate
+2026-08-11,20260811_080419,PANW,Information Technology & AI,0.76,0.19,0.28,0.39,0.405,0.217,Moderate
+2026-08-11,20260811_080419,PEP,Consumer Discretionary & Staples,0.29,0.52,-0.25,0.53,0.272,0.317,Divergent
+2026-08-11,20260811_080419,PFE,Healthcare & Biotech,0.35,0.31,0.24,-0.7,0.05,0.435,Divergent
+2026-08-11,20260811_080419,PG,Consumer Discretionary & Staples,0.15,0.36,0.65,0.3,0.365,0.181,Moderate
+2026-08-11,20260811_080419,PH,Energy & Industrials,0.31,0.37,0.1,-0.04,0.185,0.164,Moderate
+2026-08-11,20260811_080419,PLTR,Speculative & High-Beta,0.32,0.12,0.78,0.76,0.495,0.284,Moderate
+2026-08-11,20260811_080419,PM,Consumer Discretionary & Staples,0.54,0.15,0.45,0.0,0.285,0.219,Moderate
+2026-08-11,20260811_080419,PNC,Financials & Banking,0.51,0.39,0.13,0.2,0.308,0.151,Moderate
+2026-08-11,20260811_080419,PRU,Financials & Banking,0.56,0.27,0.12,0.66,0.402,0.217,Moderate
+2026-08-11,20260811_080419,PSX,Energy & Industrials,0.48,0.17,-0.24,-0.2,0.053,0.294,Moderate
+2026-08-11,20260811_080419,PYPL,Financials & Banking,0.27,0.37,0.27,0.09,0.25,0.101,Synchronized
+2026-08-11,20260811_080419,QCOM,Information Technology & AI,0.65,0.44,0.72,-0.12,0.422,0.33,Divergent
+2026-08-11,20260811_080419,RBLX,Speculative & High-Beta,0.47,0.74,0.13,0.51,0.462,0.218,Moderate
+2026-08-11,20260811_080419,REGN,Healthcare & Biotech,0.25,0.14,0.58,0.6,0.392,0.201,Moderate
+2026-08-11,20260811_080419,RF,Financials & Banking,0.2,0.72,0.58,0.5,0.5,0.19,Moderate
+2026-08-11,20260811_080419,RIOT,Speculative & High-Beta,0.42,0.5,0.23,0.4,0.387,0.098,Extreme
+2026-08-11,20260811_080419,RIVN,Speculative & High-Beta,0.81,0.28,-0.04,0.8,0.462,0.361,Divergent
+2026-08-11,20260811_080419,RMD,Healthcare & Biotech,0.3,0.08,0.35,-0.2,0.132,0.217,Moderate
+2026-08-11,20260811_080419,ROKU,Speculative & High-Beta,0.38,0.12,0.05,0.8,0.338,0.294,Moderate
+2026-08-11,20260811_080419,ROSS,Consumer Discretionary & Staples,0.19,0.28,0.19,0.25,0.228,0.039,Synchronized
+2026-08-11,20260811_080419,RSG,Energy & Industrials,0.53,0.18,0.32,0.33,0.34,0.125,Synchronized
+2026-08-11,20260811_080419,SBUX,Consumer Discretionary & Staples,0.37,0.3,0.08,-0.28,0.117,0.253,Moderate
+2026-08-11,20260811_080419,SCHW,Financials & Banking,0.54,0.05,0.56,0.55,0.425,0.217,Moderate
+2026-08-11,20260811_080419,SHW,Energy & Industrials,0.42,0.29,0.39,0.2,0.325,0.087,Extreme
+2026-08-11,20260811_080419,SLB,Energy & Industrials,0.34,0.63,0.44,0.5,0.478,0.105,Synchronized
+2026-08-11,20260811_080419,SMCI,Information Technology & AI,0.12,0.04,0.37,0.21,0.185,0.123,Synchronized
+2026-08-11,20260811_080419,SNPS,Information Technology & AI,0.42,0.03,-0.14,0.57,0.22,0.286,Moderate
+2026-08-11,20260811_080419,SOFI,Speculative & High-Beta,0.31,-0.24,0.57,0.05,0.172,0.301,Divergent
+2026-08-11,20260811_080419,SPGI,Financials & Banking,0.37,0.54,0.46,0.22,0.398,0.119,Synchronized
+2026-08-11,20260811_080419,STT,Financials & Banking,0.38,0.02,0.15,0.2,0.188,0.129,Synchronized
+2026-08-11,20260811_080419,STX,Information Technology & AI,0.58,0.52,0.34,-0.5,0.235,0.433,Divergent
+2026-08-11,20260811_080419,SYK,Healthcare & Biotech,0.58,0.63,0.41,0.49,0.528,0.084,Extreme
+2026-08-11,20260811_080419,TEL,Information Technology & AI,0.27,0.52,0.2,0.18,0.292,0.136,Synchronized
+2026-08-11,20260811_080419,TFC,Financials & Banking,0.73,0.37,0.23,0.13,0.365,0.227,Moderate
+2026-08-11,20260811_080419,TGT,Consumer Discretionary & Staples,0.46,0.26,-0.07,0.5,0.288,0.226,Moderate
+2026-08-11,20260811_080419,TJX,Consumer Discretionary & Staples,0.42,-0.38,0.5,-0.2,0.085,0.381,Divergent
+2026-08-11,20260811_080419,TMO,Healthcare & Biotech,0.58,0.04,0.2,0.05,0.218,0.219,Moderate
+2026-08-11,20260811_080419,TRV,Financials & Banking,0.31,0.06,0.81,0.2,0.345,0.283,Moderate
+2026-08-11,20260811_080419,TSLA,Consumer Discretionary & Staples,0.08,-0.17,0.18,0.56,0.162,0.263,Moderate
+2026-08-11,20260811_080419,TXN,Information Technology & AI,0.31,0.2,0.5,0.3,0.328,0.108,Synchronized
+2026-08-11,20260811_080419,UNH,Healthcare & Biotech,0.65,0.43,0.09,0.22,0.348,0.213,Moderate
+2026-08-11,20260811_080419,UNP,Energy & Industrials,0.07,-0.36,-0.06,0.2,-0.037,0.208,Moderate
+2026-08-11,20260811_080419,UPS,Energy & Industrials,0.38,-0.17,-0.14,-0.29,-0.055,0.257,Moderate
+2026-08-11,20260811_080419,UPST,Speculative & High-Beta,0.17,0.43,0.33,0.0,0.232,0.163,Moderate
+2026-08-11,20260811_080419,USB,Financials & Banking,0.32,0.44,0.36,0.0,0.28,0.167,Moderate
+2026-08-11,20260811_080419,V,Financials & Banking,0.25,0.34,-0.23,0.5,0.215,0.272,Moderate
+2026-08-11,20260811_080419,VLO,Energy & Industrials,0.23,0.17,0.09,0.0,0.122,0.086,Synchronized
+2026-08-11,20260811_080419,VRTX,Healthcare & Biotech,0.59,0.46,0.24,0.01,0.325,0.221,Moderate
+2026-08-11,20260811_080419,WDC,Information Technology & AI,0.58,0.39,0.57,0.5,0.51,0.076,Extreme
+2026-08-11,20260811_080419,WFC,Financials & Banking,0.58,0.78,0.28,0.06,0.425,0.276,Moderate
+2026-08-11,20260811_080419,WM,Energy & Industrials,0.8,0.22,-0.15,0.0,0.218,0.361,Divergent
+2026-08-11,20260811_080419,WMT,Consumer Discretionary & Staples,0.66,0.68,-0.45,0.3,0.298,0.457,Divergent
+2026-08-11,20260811_080419,WST,Healthcare & Biotech,0.2,0.62,0.45,0.2,0.368,0.178,Moderate
+2026-08-11,20260811_080419,XOM,Energy & Industrials,0.47,0.42,0.48,0.15,0.38,0.135,Synchronized
+2026-08-11,20260811_080419,YUM,Consumer Discretionary & Staples,0.38,0.35,0.52,-0.2,0.262,0.275,Moderate
+2026-08-11,20260811_080419,ZTS,Healthcare & Biotech,0.25,0.34,0.44,0.0,0.258,0.163,Moderate
